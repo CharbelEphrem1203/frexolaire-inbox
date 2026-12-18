@@ -1,687 +1,1808 @@
 [
   {
-    "slug": "centrale-photovoltaique",
-    "title": "Centrale photovoltaïque : définition, types et coûts 2026",
-    "focus": "centrale photovoltaïque"
-  },
-  {
-    "slug": "assurance-habitation-panneaux-solaires",
-    "title": "Panneaux solaires et assurance habitation : le guide",
-    "focus": "assurance habitation panneaux solaires"
-  },
-  {
-    "slug": "consuel-photovoltaique-2026",
-    "title": "Consuel photovoltaïque 2026 : obtenir son attestation",
-    "focus": "consuel photovoltaïque"
-  },
-  {
-    "slug": "panneaux-solaires-corse-2026",
-    "title": "Panneaux solaires en Corse : guide local 2026",
-    "focus": "Panneaux solaires en Corse"
-  },
-  {
-    "slug": "panneaux-solaires-montpellier-occitanie",
-    "title": "Panneaux solaires à Montpellier et en Occitanie : guide local 2026",
-    "focus": "Panneaux solaires à Montpellier"
-  },
-  {
-    "slug": "panneaux-solaires-nice-cote-azur",
-    "title": "Panneaux solaires à Nice et sur la Côte d'Azur : guide local 2026",
-    "focus": "Panneaux solaires à Nice"
-  },
-  {
-    "slug": "panneaux-solaires-reims-champagne",
-    "title": "Panneaux solaires à Reims et en Champagne : guide local 2026",
-    "focus": "Panneaux solaires à Reims"
-  },
-  {
-    "slug": "panneaux-solaires-dijon-bourgogne",
-    "title": "Panneaux solaires à Dijon et en Bourgogne-Franche-Comté : guide local 2026",
-    "focus": "Panneaux solaires à Dijon"
-  },
-  {
-    "slug": "panneaux-solaires-lille-hauts-de-france",
-    "title": "Panneaux solaires à Lille et dans les Hauts-de-France : guide local 2026",
-    "focus": "Panneaux solaires à Lille"
-  },
-  {
-    "slug": "panneaux-solaires-strasbourg-grand-est",
-    "title": "Panneaux solaires à Strasbourg et dans le Grand Est : guide local 2026",
-    "focus": "Panneaux solaires à Strasbourg"
-  },
-  {
-    "slug": "panneaux-solaires-nantes-pays-de-la-loire",
-    "title": "Panneaux solaires à Nantes et en Pays-de-la-Loire : guide local 2026",
-    "focus": "Panneaux solaires à Nantes"
-  },
-  {
-    "slug": "panneaux-solaires-bordeaux-nouvelle-aquitaine",
-    "title": "Panneaux solaires à Bordeaux et en Nouvelle-Aquitaine : guide local 2026",
-    "focus": "Panneaux solaires à Bordeaux"
-  },
-  {
-    "slug": "panneaux-solaires-toulouse-haute-garonne",
-    "title": "Panneaux solaires à Toulouse et en Haute-Garonne : guide local 2026",
-    "focus": "Panneaux solaires à Toulouse"
-  },
-  {
-    "slug": "comparatif-batterie-virtuelle-2026",
-    "title": "Comparatif batterie virtuelle 2026 : MyLight, Urban Solar et OHM au banc d'essai",
-    "focus": "comparatif batterie virtuelle"
-  },
-  {
-    "slug": "batterie-virtuelle-urbansolar",
-    "title": "Batterie virtuelle UrbanSolar : ce qu'elle rapporte vraiment en 2026",
-    "focus": "batterie virtuelle UrbanSolar"
-  },
-  {
-    "slug": "batterie-virtuelle-mylight",
-    "title": "Batterie virtuelle MyLight : fonctionnement, tarifs et limites en 2026",
-    "focus": "batterie virtuelle MyLight"
-  },
-  {
-    "slug": "faut-il-installer-panneaux-solaires-france-2026",
-    "title": "Faut-il vraiment installer des panneaux solaires en France en 2026 ?",
-    "focus": "installer des panneaux solaires"
-  },
-  {
-    "slug": "voiture-electrique-panneaux-solaires-economies-5-ans",
-    "title": "Voiture électrique avec panneaux solaires : économies cumulées sur 5 ans",
-    "focus": "Voiture électrique avec panneaux solaires"
-  },
-  {
-    "slug": "panneaux-solaires-lyon-aura",
-    "title": "Installer des panneaux solaires à Lyon et en Auvergne-Rhône-Alpes en 2026",
-    "focus": "panneaux solaires Lyon"
-  },
-  {
-    "slug": "economies-panneaux-solaires-copropriete",
-    "title": "Combien rapportent vraiment les panneaux solaires en copropriété : étude de cas",
-    "focus": "panneaux solaires copropriété"
-  },
-  {
-    "slug": "ppa-solaire-entreprise",
-    "title": "PPA solaire (Power Purchase Agreement) en France : montage, fiscalité, durée",
-    "focus": "PPA solaire (Power Purchase Agreement)"
-  },
-  {
-    "slug": "batterie-physique-stockage-virtuel-comparatif",
-    "title": "Batterie physique ou stockage virtuel : le vrai comparatif 2026",
-    "focus": "stockage virtuel"
-  },
-  {
-    "slug": "maprimerenov-panneaux-solaires-verite",
-    "title": "MaPrimeRénov' et panneaux solaires : pourquoi le photovoltaïque n'y a pas droit",
-    "focus": "maprimerenov panneaux solaires"
-  },
-  {
-    "slug": "arnaques-demarchage-solaire-signaux-alerte",
-    "title": "Démarchage solaire : les 7 signaux d'une arnaque (et comment vérifier un devis)",
-    "focus": "arnaque démarchage solaire"
-  },
-  {
-    "slug": "fin-prime-autoconsommation-rachat-1-centime-2026",
-    "title": "Fin de la prime et rachat à 1,1 centime : le solaire est-il encore rentable en 2026 ?",
-    "focus": "rentabilité panneaux solaires 2026"
-  },
-  {
-    "slug": "photovoltaique-france-2027-tendances",
-    "title": "Photovoltaïque en France 2027 : tendances, prix, technologies (article pillar)",
-    "focus": "photovoltaïque en France 2027"
-  },
-  {
-    "slug": "rentabilite-installation-photovoltaique-france",
-    "title": "Quelle est la rentabilité d'une installation photovoltaïque en France ?",
-    "focus": "rentabilité installation photovoltaïque"
-  },
-  {
-    "slug": "photovoltaique-bureaux-tertiaire",
-    "title": "Photovoltaïque pour bureaux et tertiaire : conformité loi APER",
-    "focus": "Photovoltaïque pour bureaux"
-  },
-  {
-    "slug": "photovoltaique-maison-secondaire",
-    "title": "Photovoltaïque pour maison secondaire : guide complet 2026",
-    "focus": "Photovoltaïque pour maison secondaire"
-  },
-  {
-    "slug": "eco-ptz-financement-bancaire-photovoltaique",
-    "title": "Éco-PTZ et financement bancaire vert pour le photovoltaïque en 2026",
-    "focus": "éco-PTZ photovoltaïque"
-  },
-  {
-    "slug": "coup-de-pouce-cee-photovoltaique-2026",
-    "title": "CEE et photovoltaïque 2026 : ce que les certificats financent vraiment",
-    "focus": "CEE photovoltaïque"
-  },
-  {
-    "slug": "panneaux-solaires-versailles-saint-cloud-boulogne",
-    "title": "Panneaux solaires à Versailles, Saint-Cloud et Boulogne-Billancourt : ABF et rentabilité",
-    "focus": "panneaux solaires Versailles"
-  },
-  {
-    "slug": "optimiseur-puissance-solaire",
-    "title": "Optimiseur de puissance solaire (Tigo, SolarEdge) : utile ou marketing",
-    "focus": "optimiseur de puissance solaire"
-  },
-  {
-    "slug": "ombriere-photovoltaique-entreprise",
-    "title": "Ombrière photovoltaïque entreprise : prix, dimensionnement et ROI en 2026",
-    "focus": "Ombrière photovoltaïque entreprise"
-  },
-  {
-    "slug": "batterie-panneau-solaire-utile",
-    "title": "Faut-il vraiment une batterie pour des panneaux solaires en 2026 (calcul ROI)",
-    "focus": "Une batterie pour des panneaux"
-  },
-  {
-    "slug": "3-6-9-kwc-quelle-puissance-choisir",
-    "title": "3, 6 ou 9 kWc : quelle puissance choisir pour vos panneaux solaires",
-    "focus": "3, 6 ou 9 kWc"
-  },
-  {
-    "slug": "prix-installation-6-kwc-2026",
-    "title": "Prix d'une installation photovoltaïque 6 kWc en 2026 : décomposition complète",
-    "focus": "Prix d'une installation photovoltaïque 6"
-  },
-  {
-    "slug": "combien-rapportent-panneaux-solaires-autoconsommation",
-    "title": "Combien rapportent vraiment des panneaux solaires en 2026 (calcul détaillé)",
-    "focus": "Rapportent vraiment des panneaux solaires"
-  },
-  {
-    "slug": "aides-photovoltaique-entreprises-2026",
-    "title": "Aides photovoltaïque pour entreprises 2026 : ce qui reste après la réforme",
-    "focus": "Aides photovoltaïque pour entreprises 2026"
-  },
-  {
-    "slug": "aides-panneaux-solaires-ile-de-france",
-    "title": "Aides panneaux solaires en Île-de-France 2026 : ce qui existe vraiment",
-    "focus": "Aides panneaux solaires Île-de-France"
+    "slug": "fonctionnement-solaire-photovoltaique",
+    "title": "Fonctionnement solaire photovoltaïque : de la cellule au tableau électrique",
+    "focus": "fonctionnement solaire photovoltaïque",
+    "url": "https://www.frexolaire.com/blog/fonctionnement-solaire-photovoltaique/"
   },
   {
     "slug": "prime-autoconsommation-2026",
     "title": "Prime à l'autoconsommation 2026 : supprimée depuis le 5 juin (droits acquis et alternatives)",
-    "focus": "Prime à l'autoconsommation 2026"
-  },
-  {
-    "slug": "copropriete-mixte-residence-commerce-pv",
-    "title": "Copropriétés mixtes (résidence + commerces) : optimisation photovoltaïque",
-    "focus": "Copropriétés mixtes (résidence + commerces)"
-  },
-  {
-    "slug": "ppt-copropriete-photovoltaique",
-    "title": "Plan Pluriannuel de Travaux (PPT) et photovoltaïque",
-    "focus": "Plan Pluriannuel de Travaux (PPT)"
-  },
-  {
-    "slug": "audit-energetique-copropriete-photovoltaique",
-    "title": "Audit énergétique copropriété : préalable indispensable au projet photovoltaïque",
-    "focus": "Audit énergétique copropriété"
-  },
-  {
-    "slug": "autoconsommation-collective-elargie-quartier",
-    "title": "ACC élargie : autoconsommation collective entre quartiers",
-    "focus": "ACC élargie"
-  },
-  {
-    "slug": "photovoltaique-piscine-chauffage",
-    "title": "Photovoltaïque pour piscine : autoconsommer pour chauffer et filtrer",
-    "focus": "Photovoltaïque pour piscine"
-  },
-  {
-    "slug": "pv-maison-ancienne",
-    "title": "Photovoltaïque pour maison ancienne : guide pratique",
-    "focus": "Photovoltaïque pour maison ancienne"
-  },
-  {
-    "slug": "pv-maison-passive-re2020",
-    "title": "Photovoltaïque pour maison passive ou RE2020 : neutralité énergétique",
-    "focus": "Photovoltaïque pour maison passive"
-  },
-  {
-    "slug": "panneaux-solaires-toiture-ardoise",
-    "title": "Panneaux solaires sur toiture ardoise : guide complet 2026",
-    "focus": "Panneaux solaires sur toiture ardoise"
-  },
-  {
-    "slug": "panneaux-solaires-toit-terrasse-plat",
-    "title": "Panneaux solaires sur toit-terrasse plat : guide complet 2026",
-    "focus": "Panneaux solaires sur toit-terrasse plat"
-  },
-  {
-    "slug": "credit-impot-photovoltaique-2026",
-    "title": "Crédit d'impôt photovoltaïque : ce qui existe (et ce qui n'existe pas)",
-    "focus": "Crédit d'impôt photovoltaïque"
-  },
-  {
-    "slug": "aides-copropriete-photovoltaique-2026",
-    "title": "Aides photovoltaïque copropriété 2026 : le panorama honnête",
-    "focus": "Aides photovoltaïque copropriété 2026"
-  },
-  {
-    "slug": "refonte-tarifaire-s22-2026",
-    "title": "Refonte tarifaire photovoltaïque 2026 : ce qui change depuis le 5 juin",
-    "focus": "refonte tarifaire photovoltaïque 2026"
-  },
-  {
-    "slug": "kit-solaire-3-kwc-comparatif",
-    "title": "Top 5 des kits solaires 3 kWc en France en 2026",
-    "focus": "Top 5 des kits solaires"
-  },
-  {
-    "slug": "installer-panneaux-solaires-soi-meme",
-    "title": "Installer ses panneaux solaires soi-même en 2026 : ce que vous perdez",
-    "focus": "Installer ses panneaux solaires soi-même"
-  },
-  {
-    "slug": "kit-solaire-plug-and-play",
-    "title": "Kit solaire plug & play (balcon, jardin) en 2026 : avis honnête",
-    "focus": "Kit solaire plug & play"
-  },
-  {
-    "slug": "lfp-vs-lithium-ion-vs-plomb-batterie-solaire",
-    "title": "LFP, lithium-ion ou plomb : quelle technologie pour une batterie solaire en 2026",
-    "focus": "LFP, lithium-ion ou plomb"
-  },
-  {
-    "slug": "batterie-virtuelle",
-    "title": "Batterie virtuelle : comment ça marche et pour qui c'est intéressant en 2026",
-    "focus": "batterie virtuelle photovoltaïque"
-  },
-  {
-    "slug": "dimensionner-batterie-solaire",
-    "title": "Dimensionner sa batterie solaire : la méthode complète",
-    "focus": "Dimensionner sa batterie solaire"
-  },
-  {
-    "slug": "comparatif-batteries-solaires-2026",
-    "title": "Meilleures batteries solaires 2026 : comparatif Huawei, Growatt, BYD, Pylontech",
-    "focus": "Meilleures batteries solaires 2026"
-  },
-  {
-    "slug": "micro-onduleur-vs-onduleur-string",
-    "title": "Micro-onduleur ou onduleur string : guide de choix complet (2026)",
-    "focus": "micro-onduleur ou onduleur string"
-  },
-  {
-    "slug": "abf-panneau-solaire-paris",
-    "title": "Architecte des Bâtiments de France et photovoltaïque : ce qui passe à Paris (et ce qui ne passe pas)",
-    "focus": "Architecte des Bâtiments de France"
-  },
-  {
-    "slug": "autoconsommation-collective-enedis-cac",
-    "title": "Autoconsommation collective : comment fonctionne le contrat CAC d'Enedis",
-    "focus": "autoconsommation collective"
-  },
-  {
-    "slug": "voter-solaire-ag-copropriete",
-    "title": "Faire voter une installation solaire en AG de copropriété : la marche à suivre",
-    "focus": "installation solaire copropriété AG"
-  },
-  {
-    "slug": "suramortissement-photovoltaique",
-    "title": "Suramortissement et photovoltaïque : ce que dit l'article 39 decies en 2026",
-    "focus": "suramortissement photovoltaïque"
-  },
-  {
-    "slug": "maintenance-photovoltaique-entreprise",
-    "title": "Maintenance photovoltaïque pour entreprise : norme NF EN 62446-1 et bonnes pratiques",
-    "focus": "maintenance photovoltaïque entreprise"
-  },
-  {
-    "slug": "decarbonation-entreprise-solaire",
-    "title": "Décarboner son entreprise grâce au photovoltaïque : Bilan Carbone, scope 2, communication RSE",
-    "focus": "décarbonation entreprise photovoltaïque"
-  },
-  {
-    "slug": "loi-aper-2023-ombrieres-parking",
-    "title": "Loi APER 2023 sur les ombrières photovoltaïques : qui est concerné, quel calendrier",
-    "focus": "Loi APER 2023"
-  },
-  {
-    "slug": "vendre-maison-panneaux-solaires",
-    "title": "Vendre sa maison équipée de panneaux solaires : démarches et plus-value",
-    "focus": "Vendre sa maison équipée"
-  },
-  {
-    "slug": "panneaux-solaires-hiver",
-    "title": "Panneaux solaires l'hiver : production réelle, neige, gel et entretien",
-    "focus": "Panneaux solaires l'hiver"
-  },
-  {
-    "slug": "integration-bati-vs-surimposition",
-    "title": "Intégration au bâti ou surimposition : que choisir en 2026",
-    "focus": "Intégration au bâti"
-  },
-  {
-    "slug": "panneaux-solaires-toit-tuile",
-    "title": "Installer des panneaux solaires sur toit en tuile : tout ce qu'il faut savoir",
-    "focus": "Installer des panneaux solaires"
-  },
-  {
-    "slug": "credit-bail-solaire-vs-achat-vs-ppa",
-    "title": "Achat, leasing ou PPA solaire : quel financement choisir pour son installation entreprise",
-    "focus": "Achat, leasing ou PPA solaire"
-  },
-  {
-    "slug": "maprimerenov-photovoltaique",
-    "title": "MaPrimeRénov' et panneaux solaires : ce qui est vraiment éligible en 2026",
-    "focus": "MaPrimeRénov' panneaux solaires"
-  },
-  {
-    "slug": "tarif-achat-edf-oa-2026",
-    "title": "Tarif d'achat EDF OA 2026 : le nouveau tarif unique de 1,1 c€/kWh expliqué",
-    "focus": "Tarif d'achat EDF OA 2026"
-  },
-  {
-    "slug": "aides-panneaux-solaires-2026",
-    "title": "Aides panneaux solaires 2026 : ce qui existe encore après la fin de la prime (guide complet)",
-    "focus": "Aides panneaux solaires 2026"
+    "focus": "prime à l'autoconsommation 2026",
+    "url": "https://www.frexolaire.com/blog/prime-autoconsommation-2026/"
   },
   {
     "slug": "tva-5-5-panneaux-solaires",
     "title": "TVA à 5,5 % sur les panneaux solaires depuis le 1er octobre 2025 : conditions et démarches",
-    "focus": "TVA 5,5 % panneaux solaires"
+    "focus": "TVA panneaux solaires",
+    "url": "https://www.frexolaire.com/blog/tva-5-5-panneaux-solaires/"
   },
   {
-    "slug": "combien-coute-installation-panneaux-solaires-2026-france",
-    "title": "Combien coûte une installation de panneaux solaires en 2026 en France ?",
-    "focus": "prix installation panneaux solaires"
+    "slug": "aides-panneaux-solaires-2026",
+    "title": "Aides panneaux solaires 2026 : ce qui existe encore après la fin de la prime (guide complet)",
+    "focus": "aide panneau solaire 2026",
+    "url": "https://www.frexolaire.com/blog/aides-panneaux-solaires-2026/"
   },
   {
-    "slug": "triphase-monophase-panneaux-solaires",
-    "title": "Triphasé ou monophasé pour panneaux solaires : guide de choix",
-    "focus": "triphasé ou monophasé panneaux solaires"
+    "slug": "tarif-achat-edf-oa-2026",
+    "title": "Tarif d'achat EDF OA 2026 : le nouveau tarif unique de 1,1 c€/kWh expliqué",
+    "focus": "tarif d'achat EDF OA",
+    "url": "https://www.frexolaire.com/blog/tarif-achat-edf-oa-2026/"
   },
   {
-    "slug": "smart-home-energetique-pv",
-    "title": "Smart home énergétique : optimiser son photovoltaïque en 2026",
-    "focus": "smart home énergétique"
+    "slug": "aides-panneaux-solaires-ile-de-france",
+    "title": "Aides panneaux solaires en Île-de-France 2026 : ce qui existe vraiment",
+    "focus": "aide photovoltaïque Île-de-France",
+    "url": "https://www.frexolaire.com/blog/aides-panneaux-solaires-ile-de-france/"
   },
   {
-    "slug": "ballon-thermodynamique-photovoltaique",
-    "title": "Ballon thermodynamique + photovoltaïque : ECS solaire optimisée",
-    "focus": "ballon thermodynamique photovoltaïque"
+    "slug": "aides-photovoltaique-entreprises-2026",
+    "title": "Aides photovoltaïque pour entreprises 2026 : ce qui reste après la réforme",
+    "focus": "aides photovoltaïque entreprises 2026",
+    "url": "https://www.frexolaire.com/blog/aides-photovoltaique-entreprises-2026/"
   },
   {
-    "slug": "pompe-chaleur-photovoltaique-combo",
-    "title": "Pompe à chaleur + photovoltaïque : le combo gagnant 2026",
-    "focus": "pompe à chaleur photovoltaïque"
+    "slug": "prix-installation-6-kwc-2026",
+    "title": "Prix d'une installation photovoltaïque 6 kWc en 2026 : décomposition complète",
+    "focus": "installation photovoltaïque 6 kWc",
+    "url": "https://www.frexolaire.com/blog/prix-installation-6-kwc-2026/"
   },
   {
-    "slug": "maison-hors-reseau-autonomie-2026",
-    "title": "Maison hors réseau : autonomie 100 % en 2026",
-    "focus": "maison hors réseau"
+    "slug": "3-6-9-kwc-quelle-puissance-choisir",
+    "title": "3, 6 ou 9 kWc : quelle puissance choisir pour vos panneaux solaires",
+    "focus": "quelle puissance panneaux solaires",
+    "url": "https://www.frexolaire.com/blog/3-6-9-kwc-quelle-puissance-choisir/"
   },
   {
-    "slug": "solaire-mobil-home-camping-car-bateau",
-    "title": "Solaire pour mobil-home, camping-car et bateau : guide complet 2026",
-    "focus": "solaire mobil-home"
+    "slug": "batterie-panneau-solaire-utile",
+    "title": "Faut-il vraiment une batterie pour des panneaux solaires en 2026 (calcul ROI)",
+    "focus": "batterie panneau solaire",
+    "url": "https://www.frexolaire.com/blog/batterie-panneau-solaire-utile/"
   },
   {
-    "slug": "installation-solaire-off-grid-autonomie",
-    "title": "Installation solaire off-grid : autonomie totale en 2026",
-    "focus": "Installation solaire off-grid"
+    "slug": "panneaux-solaires-toit-tuile",
+    "title": "Installer des panneaux solaires sur toit en tuile : tout ce qu'il faut savoir",
+    "focus": "panneaux solaires sur toit en tuile",
+    "url": "https://www.frexolaire.com/blog/panneaux-solaires-toit-tuile/"
   },
   {
-    "slug": "recyclage-panneaux-solaires-fin-vie-france",
-    "title": "Recyclage des panneaux solaires en fin de vie : la filière française 2026",
-    "focus": "Recyclage des panneaux solaires"
+    "slug": "integration-bati-vs-surimposition",
+    "title": "Intégration au bâti ou surimposition : que choisir en 2026",
+    "focus": "surimposition",
+    "url": "https://www.frexolaire.com/blog/integration-bati-vs-surimposition/"
   },
   {
-    "slug": "panne-onduleur-solaire-symptomes-causes",
-    "title": "Pannes onduleur solaire : symptômes, causes, remplacement",
-    "focus": "Pannes onduleur solaire"
+    "slug": "panneaux-solaires-hiver",
+    "title": "Panneaux solaires l'hiver : production réelle, neige, gel et entretien",
+    "focus": "panneaux solaires en hiver",
+    "url": "https://www.frexolaire.com/blog/panneaux-solaires-hiver/"
   },
   {
-    "slug": "nettoyage-panneaux-solaires-frequence-methode",
-    "title": "Nettoyage panneaux solaires : fréquence et méthode",
-    "focus": "Nettoyage panneaux solaires"
+    "slug": "vendre-maison-panneaux-solaires",
+    "title": "Vendre sa maison équipée de panneaux solaires : démarches et plus-value",
+    "focus": "vendre sa maison avec panneaux solaires",
+    "url": "https://www.frexolaire.com/blog/vendre-maison-panneaux-solaires/"
   },
   {
-    "slug": "diagnostic-panne-photovoltaique",
-    "title": "Diagnostic panne photovoltaïque : guide pas-à-pas",
-    "focus": "Diagnostic panne photovoltaïque"
+    "slug": "loi-aper-2023-ombrieres-parking",
+    "title": "Loi APER 2023 sur les ombrières photovoltaïques : qui est concerné, quel calendrier",
+    "focus": "Loi APER",
+    "url": "https://www.frexolaire.com/blog/loi-aper-2023-ombrieres-parking/"
   },
   {
-    "slug": "bornes-irve-copropriete-2026",
-    "title": "Bornes IRVE en copropriété : démarches et financement 2026",
-    "focus": "Bornes IRVE en copropriété"
+    "slug": "ombriere-photovoltaique-entreprise",
+    "title": "Ombrière photovoltaïque entreprise : prix, dimensionnement et ROI en 2026",
+    "focus": "ombrière photovoltaïque",
+    "url": "https://www.frexolaire.com/blog/ombriere-photovoltaique-entreprise/"
   },
   {
-    "slug": "borne-irve-residentielle-2026",
-    "title": "Borne IRVE résidentielle : prix, modèles, installation en 2026",
-    "focus": "Borne IRVE résidentielle"
+    "slug": "ppa-solaire-entreprise",
+    "title": "PPA solaire (Power Purchase Agreement) en France : montage, fiscalité, durée",
+    "focus": "PPA solaire",
+    "url": "https://www.frexolaire.com/blog/ppa-solaire-entreprise/"
   },
   {
-    "slug": "recharger-voiture-electrique-panneaux-solaires",
-    "title": "Recharger sa voiture électrique avec ses panneaux solaires : guide complet",
-    "focus": "Recharger sa voiture électrique"
+    "slug": "decarbonation-entreprise-solaire",
+    "title": "Décarboner son entreprise grâce au photovoltaïque : Bilan Carbone, scope 2, communication RSE",
+    "focus": "décarboner son entreprise",
+    "url": "https://www.frexolaire.com/blog/decarbonation-entreprise-solaire/"
   },
   {
-    "slug": "photovoltaique-station-service-irve",
-    "title": "Photovoltaïque pour stations-service et IRVE : double opportunité 2026",
-    "focus": "Photovoltaïque pour stations-service"
+    "slug": "maintenance-photovoltaique-entreprise",
+    "title": "Maintenance photovoltaïque pour entreprise : norme NF EN 62446-1 et bonnes pratiques",
+    "focus": "maintenance photovoltaïque",
+    "url": "https://www.frexolaire.com/blog/maintenance-photovoltaique-entreprise/"
   },
   {
-    "slug": "photovoltaique-collectivites-locales",
-    "title": "Photovoltaïque pour collectivités locales : communes et intercommunalités",
-    "focus": "Photovoltaïque pour collectivités locales"
+    "slug": "suramortissement-photovoltaique",
+    "title": "Suramortissement et photovoltaïque : ce que dit l'article 39 decies en 2026",
+    "focus": "suramortissement photovoltaïque",
+    "url": "https://www.frexolaire.com/blog/suramortissement-photovoltaique/"
   },
   {
-    "slug": "photovoltaique-entrepots-logistiques",
-    "title": "Photovoltaïque pour entrepôts logistiques : le potentiel toiture inexploité",
-    "focus": "Photovoltaïque pour entrepôts logistiques"
+    "slug": "voter-solaire-ag-copropriete",
+    "title": "Faire voter une installation solaire en AG de copropriété : la marche à suivre",
+    "focus": "AG de copropriété",
+    "url": "https://www.frexolaire.com/blog/voter-solaire-ag-copropriete/"
   },
   {
-    "slug": "photovoltaique-hotel-gite-camping",
-    "title": "Photovoltaïque pour hôtel, gîte et camping : optimisation usage saisonnier",
-    "focus": "Photovoltaïque pour hôtel"
+    "slug": "autoconsommation-collective-enedis-cac",
+    "title": "Autoconsommation collective : comment fonctionne le contrat CAC d'Enedis",
+    "focus": "autoconsommation collective Enedis",
+    "url": "https://www.frexolaire.com/blog/autoconsommation-collective-enedis-cac/"
   },
   {
-    "slug": "agrivoltaisme-exploitation-agricole",
-    "title": "Photovoltaïque pour exploitation agricole : agrivoltaïsme et solaire de complément",
-    "focus": "Photovoltaïque pour exploitation agricole"
+    "slug": "economies-panneaux-solaires-copropriete",
+    "title": "Combien rapportent vraiment les panneaux solaires en copropriété : exemple chiffré",
+    "focus": "panneaux solaires en copropriété",
+    "url": "https://www.frexolaire.com/blog/economies-panneaux-solaires-copropriete/"
   },
   {
-    "slug": "top-10-installateurs-photovoltaiques-france-2026",
-    "title": "Choisir son installateur photovoltaïque en 2026 : les modèles du marché",
-    "focus": "choisir son installateur photovoltaïque"
+    "slug": "micro-onduleur-vs-onduleur-string",
+    "title": "Micro-onduleur ou onduleur string : guide de choix complet (2026)",
+    "focus": "micro-onduleur ou onduleur string",
+    "url": "https://www.frexolaire.com/blog/micro-onduleur-vs-onduleur-string/"
   },
   {
-    "slug": "enphase-iq8-vs-huawei-sun2000",
-    "title": "Enphase IQ8 vs Huawei SUN2000 : quel onduleur en 2026",
-    "focus": "Enphase IQ8 vs Huawei SUN2000"
-  },
-  {
-    "slug": "jinko-vs-dmegc-vs-ja-solar",
-    "title": "Jinko vs DMEGC vs JA Solar : comparatif panneaux 2026",
-    "focus": "Jinko vs DMEGC vs JA"
-  },
-  {
-    "slug": "panneaux-solaires-bretagne",
-    "title": "Panneaux solaires en Bretagne : la vérité sur le rendement",
-    "focus": "panneaux solaires Bretagne"
-  },
-  {
-    "slug": "panneaux-solaires-marseille-paca",
-    "title": "Panneaux solaires à Marseille et en région PACA : guide complet 2026",
-    "focus": "Panneaux solaires à Marseille"
-  },
-  {
-    "slug": "panneaux-solaires-paris-guide-2026",
-    "title": "Installation de panneaux solaires à Paris en 2026 : ABF, prix, rentabilité",
-    "focus": "Installation de panneaux solaires"
-  },
-  {
-    "slug": "test-kit-solaire-balcon-2026",
-    "title": "Test des kits solaires balcon en 2026 : Beem vs Sunology vs Sunethic",
-    "focus": "Test des kits solaires balcon"
-  },
-  {
-    "slug": "securite-electrique-installation-solaire",
-    "title": "Sécurité électrique des installations photovoltaïques : DC, arc électrique, AFCI",
-    "focus": "Sécurité électrique des installations photovoltaïques"
-  },
-  {
-    "slug": "garantie-decennale-photovoltaique",
-    "title": "Garantie décennale photovoltaïque : ce qu'elle couvre, ce qu'elle ne couvre pas",
-    "focus": "Garantie décennale photovoltaïque"
-  },
-  {
-    "slug": "onduleur-hybride-comparatif-2026",
-    "title": "Comparatif des meilleurs onduleurs hybrides solaires en 2026",
-    "focus": "onduleur hybride"
-  },
-  {
-    "slug": "production-panneau-solaire-region-france",
-    "title": "Production solaire en kWh/kWc/an par région française : carte 2026",
-    "focus": "production solaire par région"
-  },
-  {
-    "slug": "panneaux-tiger-neo-topcon",
-    "title": "Panneaux Tiger Neo (TOPCon) Jinko : performance, garantie, comparatif",
-    "focus": "Jinko Tiger Neo"
+    "slug": "optimiseur-puissance-solaire",
+    "title": "Optimiseur de puissance solaire (Tigo, SolarEdge) : utile ou marketing",
+    "focus": "optimiseur de puissance solaire",
+    "url": "https://www.frexolaire.com/blog/optimiseur-puissance-solaire/"
   },
   {
     "slug": "panneaux-bifaciaux",
     "title": "Panneaux solaires bifaciaux : gain réel, surcoût et cas d'usage",
-    "focus": "panneaux solaires bifaciaux"
+    "focus": "panneaux bifaciaux",
+    "url": "https://www.frexolaire.com/blog/panneaux-bifaciaux/"
   },
   {
-    "slug": "recyclage-bilan-carbone-panneaux-solaires",
-    "title": "Recyclage et bilan carbone des panneaux solaires : les vrais chiffres",
-    "focus": "recyclage panneaux solaires"
+    "slug": "panneaux-tiger-neo-topcon",
+    "title": "Panneaux Tiger Neo (TOPCon) Jinko : performance, garantie, comparatif",
+    "focus": "Jinko Tiger Neo",
+    "url": "https://www.frexolaire.com/blog/panneaux-tiger-neo-topcon/"
   },
   {
-    "slug": "autoconsommation-collective-copropriete-idf-2026",
-    "title": "Autoconsommation collective en copropriété : ce qui change avec le décret du 26 juin 2026",
-    "focus": "autoconsommation collective copropriété"
+    "slug": "production-panneau-solaire-region-france",
+    "title": "Production solaire par région : kWh/kWc/an par ville en France (2026)",
+    "focus": "production solaire par région",
+    "url": "https://www.frexolaire.com/blog/production-panneau-solaire-region-france/"
+  },
+  {
+    "slug": "onduleur-hybride-comparatif-2026",
+    "title": "Comparatif des meilleurs onduleurs hybrides solaires en 2026",
+    "focus": "meilleur onduleur hybride",
+    "url": "https://www.frexolaire.com/blog/onduleur-hybride-comparatif-2026/"
+  },
+  {
+    "slug": "garantie-decennale-photovoltaique",
+    "title": "Garantie décennale photovoltaïque : ce qu'elle couvre, ce qu'elle ne couvre pas",
+    "focus": "garantie décennale photovoltaïque",
+    "url": "https://www.frexolaire.com/blog/garantie-decennale-photovoltaique/"
+  },
+  {
+    "slug": "securite-electrique-installation-solaire",
+    "title": "Sécurité électrique des installations photovoltaïques : DC, arc électrique, AFCI",
+    "focus": "sécurité électrique photovoltaïque",
+    "url": "https://www.frexolaire.com/blog/securite-electrique-installation-solaire/"
+  },
+  {
+    "slug": "comparatif-batteries-solaires-2026",
+    "title": "Meilleures batteries solaires 2026 : comparatif Huawei, Growatt, BYD, Pylontech",
+    "focus": "meilleure batterie solaire",
+    "url": "https://www.frexolaire.com/blog/comparatif-batteries-solaires-2026/"
+  },
+  {
+    "slug": "dimensionner-batterie-solaire",
+    "title": "Dimensionner sa batterie solaire : la méthode complète",
+    "focus": "dimensionner sa batterie",
+    "url": "https://www.frexolaire.com/blog/dimensionner-batterie-solaire/"
+  },
+  {
+    "slug": "lfp-vs-lithium-ion-vs-plomb-batterie-solaire",
+    "title": "LFP, lithium-ion ou plomb : quelle technologie pour une batterie solaire en 2026",
+    "focus": "LFP vs lithium-ion",
+    "url": "https://www.frexolaire.com/blog/lfp-vs-lithium-ion-vs-plomb-batterie-solaire/"
+  },
+  {
+    "slug": "kit-solaire-plug-and-play",
+    "title": "Kit solaire plug & play (balcon, jardin) en 2026 : avis honnête",
+    "focus": "Kit solaire plug",
+    "url": "https://www.frexolaire.com/blog/kit-solaire-plug-and-play/"
+  },
+  {
+    "slug": "installer-panneaux-solaires-soi-meme",
+    "title": "Installer ses panneaux solaires soi-même en 2026 : ce que vous perdez",
+    "focus": "Installer ses panneaux solaires soi-même",
+    "url": "https://www.frexolaire.com/blog/installer-panneaux-solaires-soi-meme/"
+  },
+  {
+    "slug": "kit-solaire-3-kwc-comparatif",
+    "title": "Top 5 des kits solaires 3 kWc en France en 2026",
+    "focus": "kit solaire 3 kWc",
+    "url": "https://www.frexolaire.com/blog/kit-solaire-3-kwc-comparatif/"
+  },
+  {
+    "slug": "panneaux-solaires-paris-guide-2026",
+    "title": "Installation de panneaux solaires à Paris en 2026 : ABF, prix, rentabilité",
+    "focus": "panneaux solaires Paris",
+    "url": "https://www.frexolaire.com/blog/panneaux-solaires-paris-guide-2026/"
+  },
+  {
+    "slug": "panneaux-solaires-versailles-saint-cloud-boulogne",
+    "title": "Panneaux solaires à Versailles, Saint-Cloud et Boulogne-Billancourt : ABF et rentabilité",
+    "focus": "panneaux solaires Versailles",
+    "url": "https://www.frexolaire.com/blog/panneaux-solaires-versailles-saint-cloud-boulogne/"
+  },
+  {
+    "slug": "jinko-vs-dmegc-vs-ja-solar",
+    "title": "Jinko vs DMEGC vs JA Solar : comparatif panneaux 2026",
+    "focus": "Jinko vs DMEGC vs JA",
+    "url": "https://www.frexolaire.com/blog/jinko-vs-dmegc-vs-ja-solar/"
+  },
+  {
+    "slug": "enphase-iq8-vs-huawei-sun2000",
+    "title": "Enphase IQ8 vs Huawei SUN2000 : quel onduleur en 2026",
+    "focus": "Enphase IQ8",
+    "url": "https://www.frexolaire.com/blog/enphase-iq8-vs-huawei-sun2000/"
+  },
+  {
+    "slug": "top-10-installateurs-photovoltaiques-france-2026",
+    "title": "Comment choisir son installateur photovoltaïque en 2026",
+    "focus": "choisir son installateur photovoltaïque",
+    "url": "https://www.frexolaire.com/blog/top-10-installateurs-photovoltaiques-france-2026/"
+  },
+  {
+    "slug": "coup-de-pouce-cee-photovoltaique-2026",
+    "title": "CEE et photovoltaïque 2026 : ce que les certificats financent vraiment",
+    "focus": "CEE photovoltaïque",
+    "url": "https://www.frexolaire.com/blog/coup-de-pouce-cee-photovoltaique-2026/"
+  },
+  {
+    "slug": "aides-copropriete-photovoltaique-2026",
+    "title": "Aides photovoltaïque copropriété 2026 : le panorama honnête",
+    "focus": "aides photovoltaïque copropriété 2026",
+    "url": "https://www.frexolaire.com/blog/aides-copropriete-photovoltaique-2026/"
+  },
+  {
+    "slug": "eco-ptz-financement-bancaire-photovoltaique",
+    "title": "Éco-PTZ et financement bancaire vert pour le photovoltaïque en 2026",
+    "focus": "éco-PTZ",
+    "url": "https://www.frexolaire.com/blog/eco-ptz-financement-bancaire-photovoltaique/"
+  },
+  {
+    "slug": "credit-impot-photovoltaique-2026",
+    "title": "Crédit d'impôt photovoltaïque : ce qui existe (et ce qui n'existe pas)",
+    "focus": "crédit d'impôt photovoltaïque",
+    "url": "https://www.frexolaire.com/blog/credit-impot-photovoltaique-2026/"
+  },
+  {
+    "slug": "panneaux-solaires-toit-terrasse-plat",
+    "title": "Panneaux solaires en toiture terrasse et toit plat : guide photovoltaïque 2026",
+    "focus": "panneau solaire toit plat",
+    "url": "https://www.frexolaire.com/blog/panneaux-solaires-toit-terrasse-plat/"
+  },
+  {
+    "slug": "panneaux-solaires-toiture-ardoise",
+    "title": "Panneaux solaires sur toiture ardoise : guide complet 2026",
+    "focus": "panneaux solaires toiture ardoise",
+    "url": "https://www.frexolaire.com/blog/panneaux-solaires-toiture-ardoise/"
+  },
+  {
+    "slug": "pv-maison-passive-re2020",
+    "title": "Photovoltaïque pour maison passive ou RE2020 : neutralité énergétique",
+    "focus": "maison passive",
+    "url": "https://www.frexolaire.com/blog/pv-maison-passive-re2020/"
+  },
+  {
+    "slug": "pv-maison-ancienne",
+    "title": "Photovoltaïque pour maison ancienne : guide pratique",
+    "focus": "maison ancienne",
+    "url": "https://www.frexolaire.com/blog/pv-maison-ancienne/"
+  },
+  {
+    "slug": "photovoltaique-piscine-chauffage",
+    "title": "Photovoltaïque pour piscine : autoconsommer pour chauffer et filtrer",
+    "focus": "photovoltaïque piscine",
+    "url": "https://www.frexolaire.com/blog/photovoltaique-piscine-chauffage/"
+  },
+  {
+    "slug": "photovoltaique-maison-secondaire",
+    "title": "Photovoltaïque pour maison secondaire : guide complet 2026",
+    "focus": "panneau solaire résidence secondaire",
+    "url": "https://www.frexolaire.com/blog/photovoltaique-maison-secondaire/"
+  },
+  {
+    "slug": "agrivoltaisme-exploitation-agricole",
+    "title": "Photovoltaïque pour exploitation agricole : agrivoltaïsme et solaire de complément",
+    "focus": "toiture photovoltaïque agricole",
+    "url": "https://www.frexolaire.com/blog/agrivoltaisme-exploitation-agricole/"
+  },
+  {
+    "slug": "photovoltaique-hotel-gite-camping",
+    "title": "Toiture photovoltaïque pour hôtel, gîte et camping : optimiser l'usage saisonnier",
+    "focus": "toiture photovoltaïque hôtel",
+    "url": "https://www.frexolaire.com/blog/photovoltaique-hotel-gite-camping/"
+  },
+  {
+    "slug": "photovoltaique-entrepots-logistiques",
+    "title": "Photovoltaïque pour entrepôts logistiques : le potentiel toiture inexploité",
+    "focus": "photovoltaïque entrepôt logistique",
+    "url": "https://www.frexolaire.com/blog/photovoltaique-entrepots-logistiques/"
+  },
+  {
+    "slug": "photovoltaique-bureaux-tertiaire",
+    "title": "Photovoltaïque pour bureaux et tertiaire : conformité loi APER",
+    "focus": "photovoltaïque bureaux",
+    "url": "https://www.frexolaire.com/blog/photovoltaique-bureaux-tertiaire/"
+  },
+  {
+    "slug": "photovoltaique-collectivites-locales",
+    "title": "Photovoltaïque pour collectivités locales : communes et intercommunalités",
+    "focus": "photovoltaïque collectivités locales",
+    "url": "https://www.frexolaire.com/blog/photovoltaique-collectivites-locales/"
+  },
+  {
+    "slug": "photovoltaique-station-service-irve",
+    "title": "Photovoltaïque station-service et bornes IRVE en 2026",
+    "focus": "photovoltaïque station-service",
+    "url": "https://www.frexolaire.com/blog/photovoltaique-station-service-irve/"
+  },
+  {
+    "slug": "autoconsommation-collective-elargie-quartier",
+    "title": "ACC élargie : autoconsommation collective entre quartiers",
+    "focus": "autoconsommation collective élargie",
+    "url": "https://www.frexolaire.com/blog/autoconsommation-collective-elargie-quartier/"
+  },
+  {
+    "slug": "audit-energetique-copropriete-photovoltaique",
+    "title": "Audit énergétique copropriété : préalable indispensable au projet photovoltaïque",
+    "focus": "audit énergétique copropriété",
+    "url": "https://www.frexolaire.com/blog/audit-energetique-copropriete-photovoltaique/"
+  },
+  {
+    "slug": "ppt-copropriete-photovoltaique",
+    "title": "Plan Pluriannuel de Travaux (PPT) et photovoltaïque",
+    "focus": "PPT copropriété",
+    "url": "https://www.frexolaire.com/blog/ppt-copropriete-photovoltaique/"
+  },
+  {
+    "slug": "copropriete-mixte-residence-commerce-pv",
+    "title": "Copropriétés mixtes (résidence + commerces) : optimisation photovoltaïque",
+    "focus": "copropriété mixte",
+    "url": "https://www.frexolaire.com/blog/copropriete-mixte-residence-commerce-pv/"
+  },
+  {
+    "slug": "recharger-voiture-electrique-panneaux-solaires",
+    "title": "Recharger sa voiture électrique avec ses panneaux solaires",
+    "focus": "recharger sa voiture électrique avec ses panneaux solaires",
+    "url": "https://www.frexolaire.com/blog/recharger-voiture-electrique-panneaux-solaires/"
+  },
+  {
+    "slug": "borne-irve-residentielle-2026",
+    "title": "Borne IRVE résidentielle : prix, TVA et installation en 2026",
+    "focus": "borne IRVE résidentielle",
+    "url": "https://www.frexolaire.com/blog/borne-irve-residentielle-2026/"
+  },
+  {
+    "slug": "bornes-irve-copropriete-2026",
+    "title": "Bornes IRVE en copropriété : droit à la prise, vote et aides 2026",
+    "focus": "bornes IRVE en copropriété",
+    "url": "https://www.frexolaire.com/blog/bornes-irve-copropriete-2026/"
+  },
+  {
+    "slug": "diagnostic-panne-photovoltaique",
+    "title": "Diagnostic panne photovoltaïque : guide pas-à-pas",
+    "focus": "diagnostic panne photovoltaïque",
+    "url": "https://www.frexolaire.com/blog/diagnostic-panne-photovoltaique/"
+  },
+  {
+    "slug": "nettoyage-panneaux-solaires-frequence-methode",
+    "title": "Nettoyage panneaux solaires : fréquence et méthode",
+    "focus": "nettoyage panneaux solaires",
+    "url": "https://www.frexolaire.com/blog/nettoyage-panneaux-solaires-frequence-methode/"
+  },
+  {
+    "slug": "panne-onduleur-solaire-symptomes-causes",
+    "title": "Pannes onduleur solaire : symptômes, causes, remplacement",
+    "focus": "panne onduleur solaire",
+    "url": "https://www.frexolaire.com/blog/panne-onduleur-solaire-symptomes-causes/"
+  },
+  {
+    "slug": "installation-solaire-off-grid-autonomie",
+    "title": "Installation solaire off-grid : autonomie totale en 2026",
+    "focus": "Installation solaire off-grid",
+    "url": "https://www.frexolaire.com/blog/installation-solaire-off-grid-autonomie/"
+  },
+  {
+    "slug": "solaire-mobil-home-camping-car-bateau",
+    "title": "Solaire pour mobil-home, camping-car et bateau : guide complet 2026",
+    "focus": "solaire mobil-home",
+    "url": "https://www.frexolaire.com/blog/solaire-mobil-home-camping-car-bateau/"
+  },
+  {
+    "slug": "panneaux-solaires-lille-hauts-de-france",
+    "title": "Panneaux solaires à Lille et dans les Hauts-de-France : guide local 2026",
+    "focus": "panneaux solaires à Lille",
+    "url": "https://www.frexolaire.com/blog/panneaux-solaires-lille-hauts-de-france/"
+  },
+  {
+    "slug": "pompe-chaleur-photovoltaique-combo",
+    "title": "Pompe à chaleur + photovoltaïque : le combo gagnant 2026",
+    "focus": "pompe à chaleur photovoltaïque",
+    "url": "https://www.frexolaire.com/blog/pompe-chaleur-photovoltaique-combo/"
+  },
+  {
+    "slug": "ballon-thermodynamique-photovoltaique",
+    "title": "Ballon thermodynamique + photovoltaïque : ECS solaire optimisée",
+    "focus": "ballon thermodynamique photovoltaïque",
+    "url": "https://www.frexolaire.com/blog/ballon-thermodynamique-photovoltaique/"
+  },
+  {
+    "slug": "smart-home-energetique-pv",
+    "title": "Smart home énergétique : optimiser son photovoltaïque en 2026",
+    "focus": "smart home énergétique",
+    "url": "https://www.frexolaire.com/blog/smart-home-energetique-pv/"
+  },
+  {
+    "slug": "triphase-monophase-panneaux-solaires",
+    "title": "Triphasé ou monophasé pour panneaux solaires : guide de choix",
+    "focus": "linky monophasé ou triphasé",
+    "url": "https://www.frexolaire.com/blog/triphase-monophase-panneaux-solaires/"
+  },
+  {
+    "slug": "combien-coute-installation-panneaux-solaires-2026-france",
+    "title": "Combien coûte une installation de panneaux solaires en 2026 en France ?",
+    "focus": "prix installation panneaux solaires",
+    "url": "https://www.frexolaire.com/blog/combien-coute-installation-panneaux-solaires-2026-france/"
+  },
+  {
+    "slug": "rentabilite-installation-photovoltaique-france",
+    "title": "Quelle est la rentabilité d'une installation photovoltaïque en France ?",
+    "focus": "rentabilité installation photovoltaïque",
+    "url": "https://www.frexolaire.com/blog/rentabilite-installation-photovoltaique-france/"
+  },
+  {
+    "slug": "photovoltaique-france-2027-tendances",
+    "title": "Photovoltaïque en France 2027 : tendances, prix, technologies",
+    "focus": "aide panneau solaire 2027",
+    "url": "https://www.frexolaire.com/blog/photovoltaique-france-2027-tendances/"
+  },
+  {
+    "slug": "fin-prime-autoconsommation-rachat-1-centime-2026",
+    "title": "Fin de la prime et rachat à 1,1 centime : le solaire est-il encore rentable en 2026 ?",
+    "focus": "fin de la prime à l'autoconsommation",
+    "url": "https://www.frexolaire.com/blog/fin-prime-autoconsommation-rachat-1-centime-2026/"
   },
   {
     "slug": "panneaux-solaires-paris-abf-declaration-prealable",
     "title": "Panneaux solaires à Paris et en zone ABF : autorisations, délais et pièges à éviter",
-    "focus": "panneaux solaires Paris"
+    "focus": "panneaux solaires à Paris ABF",
+    "url": "https://www.frexolaire.com/blog/panneaux-solaires-paris-abf-declaration-prealable/"
   },
   {
-    "slug": "fonctionnement-solaire-photovoltaique",
-    "title": "Fonctionnement solaire photovoltaïque : de la cellule au tableau électrique",
-    "focus": "fonctionnement solaire photovoltaïque"
+    "slug": "arnaques-demarchage-solaire-signaux-alerte",
+    "title": "Démarchage solaire : les 7 signaux d'une arnaque (et comment vérifier un devis)",
+    "focus": "démarchage solaire",
+    "url": "https://www.frexolaire.com/blog/arnaques-demarchage-solaire-signaux-alerte/"
   },
   {
-    "slug": "questions-poser-installateur-photovoltaique",
-    "title": "20 questions à poser à votre installateur photovoltaïque avant de signer",
-    "focus": "questions installateur photovoltaïque"
+    "slug": "maprimerenov-panneaux-solaires-verite",
+    "title": "MaPrimeRénov' et panneaux solaires : pourquoi le photovoltaïque n'y a pas droit",
+    "focus": "maprimerenov panneaux solaires",
+    "url": "https://www.frexolaire.com/blog/maprimerenov-panneaux-solaires-verite/"
   },
   {
-    "slug": "couts-caches-installation-solaire",
-    "title": "Les coûts cachés d'une installation solaire : le budget complet, poste par poste",
-    "focus": "coûts cachés installation solaire"
+    "slug": "batterie-physique-stockage-virtuel-comparatif",
+    "title": "Batterie physique ou stockage virtuel : le vrai comparatif 2026",
+    "focus": "batterie physique ou virtuelle",
+    "url": "https://www.frexolaire.com/blog/batterie-physique-stockage-virtuel-comparatif/"
+  },
+  {
+    "slug": "autoconsommation-collective-copropriete-idf-2026",
+    "title": "Autoconsommation collective en copropriété : ce qui change avec le décret du 26 juin 2026",
+    "focus": "autoconsommation collective copropriété",
+    "url": "https://www.frexolaire.com/blog/autoconsommation-collective-copropriete-idf-2026/"
+  },
+  {
+    "slug": "recyclage-bilan-carbone-panneaux-solaires",
+    "title": "Recyclage et bilan carbone des panneaux solaires : les vrais chiffres",
+    "focus": "recyclage panneaux solaires",
+    "url": "https://www.frexolaire.com/blog/recyclage-bilan-carbone-panneaux-solaires/"
+  },
+  {
+    "slug": "batterie-virtuelle-mylight",
+    "title": "Batterie virtuelle MyLight : tarif 2026, fonctionnement et limites",
+    "focus": "batterie virtuelle MyLight",
+    "url": "https://www.frexolaire.com/blog/batterie-virtuelle-mylight/"
+  },
+  {
+    "slug": "batterie-virtuelle-urbansolar",
+    "title": "Batterie virtuelle UrbanSolar : ce qu'elle rapporte vraiment en 2026",
+    "focus": "batterie virtuelle UrbanSolar",
+    "url": "https://www.frexolaire.com/blog/batterie-virtuelle-urbansolar/"
+  },
+  {
+    "slug": "comparatif-batterie-virtuelle-2026",
+    "title": "Comparatif batterie virtuelle 2026 : MyLight, Urban Solar et OHM au banc d'essai",
+    "focus": "comparatif batterie virtuelle",
+    "url": "https://www.frexolaire.com/blog/comparatif-batterie-virtuelle-2026/"
+  },
+  {
+    "slug": "consuel-photovoltaique-2026",
+    "title": "Consuel photovoltaïque 2026 : obtenir son attestation",
+    "focus": "consuel photovoltaïque",
+    "url": "https://www.frexolaire.com/blog/consuel-photovoltaique-2026/"
+  },
+  {
+    "slug": "assurance-habitation-panneaux-solaires",
+    "title": "Panneaux solaires et assurance habitation : le guide",
+    "focus": "assurance habitation panneaux solaires",
+    "url": "https://www.frexolaire.com/blog/assurance-habitation-panneaux-solaires/"
+  },
+  {
+    "slug": "centrale-photovoltaique",
+    "title": "Centrale photovoltaïque : définition, types et coûts 2026",
+    "focus": "centrale photovoltaïque",
+    "url": "https://www.frexolaire.com/blog/centrale-photovoltaique/"
+  },
+  {
+    "slug": "carport-solaire",
+    "title": "Carport solaire en 2026 : règles, production, rentabilité",
+    "focus": "carport solaire",
+    "url": "https://www.frexolaire.com/blog/carport-solaire/"
+  },
+  {
+    "slug": "duree-vie-panneaux-solaires-degradation-2026",
+    "title": "Durée de vie des panneaux solaires : dégradation annuelle",
+    "focus": "durée de vie panneaux solaires",
+    "url": "https://www.frexolaire.com/blog/duree-vie-panneaux-solaires-degradation-2026/"
   },
   {
     "slug": "comprendre-devis-photovoltaique",
     "title": "Devis photovoltaïque : comprendre chaque ligne et comparer plusieurs offres",
-    "focus": "devis photovoltaïque"
+    "focus": "devis photovoltaïque",
+    "url": "https://www.frexolaire.com/blog/comprendre-devis-photovoltaique/"
   },
   {
     "slug": "contrat-installation-solaire-verifier",
     "title": "Contrat d'installation solaire : les points à vérifier avant de signer",
-    "focus": "contrat installation solaire"
+    "focus": "contrat installation solaire",
+    "url": "https://www.frexolaire.com/blog/contrat-installation-solaire-verifier/"
   },
   {
-    "slug": "toiture-adaptee-panneaux-solaires",
-    "title": "Ma toiture est-elle adaptée aux panneaux solaires ? Orientation, inclinaison, ombrage",
-    "focus": "toiture adaptée panneaux solaires"
-  },
-  {
-    "slug": "panneaux-solaires-temps-nuageux",
-    "title": "Panneaux solaires par temps nuageux : quelle production réelle ?",
-    "focus": "panneaux solaires temps nuageux"
-  },
-  {
-    "slug": "panneaux-solaires-grele-tempete-canicule",
-    "title": "Grêle, tempête, canicule, neige : ce que supportent vraiment les panneaux solaires",
-    "focus": "panneaux solaires grêle"
+    "slug": "couts-caches-installation-solaire",
+    "title": "Les coûts cachés d'une installation solaire : le budget complet, poste par poste",
+    "focus": "coûts cachés installation solaire",
+    "url": "https://www.frexolaire.com/blog/couts-caches-installation-solaire/"
   },
   {
     "slug": "etapes-installation-photovoltaique",
     "title": "Installation photovoltaïque : les étapes, de la visite technique à la mise en service",
-    "focus": "étapes installation photovoltaïque"
-  },
-  {
-    "slug": "panneaux-solaires-location-bailleur-locataire",
-    "title": "Panneaux solaires et location : ce que peuvent faire bailleur et locataire",
-    "focus": "panneaux solaires location"
-  },
-  {
-    "slug": "monocristallin-vs-polycristallin",
-    "title": "Monocristallin, polycristallin, TOPCon : comprendre les types de panneaux solaires",
-    "focus": "monocristallin polycristallin"
-  },
-  {
-    "slug": "panneaux-solaires-sans-apport",
-    "title": "Panneaux solaires « sans apport » ou « à 1 € » : offre sérieuse ou piège ?",
-    "focus": "panneaux solaires sans apport"
+    "focus": "étapes installation photovoltaïque",
+    "url": "https://www.frexolaire.com/blog/etapes-installation-photovoltaique/"
   },
   {
     "slug": "idees-recues-panneaux-solaires",
     "title": "10 idées reçues sur les panneaux solaires passées au crible",
-    "focus": "idées reçues panneaux solaires"
+    "focus": "idées reçues panneaux solaires",
+    "url": "https://www.frexolaire.com/blog/idees-recues-panneaux-solaires/"
+  },
+  {
+    "slug": "panneaux-solaires-location-bailleur-locataire",
+    "title": "Location de panneaux solaires : louer, être locataire ou louer son toit",
+    "focus": "location panneau solaire",
+    "url": "https://www.frexolaire.com/blog/panneaux-solaires-location-bailleur-locataire/"
+  },
+  {
+    "slug": "questions-poser-installateur-photovoltaique",
+    "title": "20 questions à poser à votre installateur photovoltaïque avant de signer",
+    "focus": "questions à poser à votre installateur",
+    "url": "https://www.frexolaire.com/blog/questions-poser-installateur-photovoltaique/"
+  },
+  {
+    "slug": "monocristallin-vs-polycristallin",
+    "title": "Monocristallin, polycristallin, TOPCon : comprendre les types de panneaux solaires",
+    "focus": "monocristallin ou polycristallin",
+    "url": "https://www.frexolaire.com/blog/monocristallin-vs-polycristallin/"
+  },
+  {
+    "slug": "panneaux-solaires-grele-tempete-canicule",
+    "title": "Grêle, tempête, canicule, neige : ce que supportent vraiment les panneaux solaires",
+    "focus": "grêle",
+    "url": "https://www.frexolaire.com/blog/panneaux-solaires-grele-tempete-canicule/"
+  },
+  {
+    "slug": "panneaux-solaires-sans-apport",
+    "title": "Panneaux solaires « sans apport » ou « à 1 € » : offre sérieuse ou piège ?",
+    "focus": "panneaux solaires sans apport",
+    "url": "https://www.frexolaire.com/blog/panneaux-solaires-sans-apport/"
+  },
+  {
+    "slug": "panneaux-solaires-temps-nuageux",
+    "title": "Panneaux solaires par temps nuageux : quelle production réelle ?",
+    "focus": "panneau solaire par temps nuageux",
+    "url": "https://www.frexolaire.com/blog/panneaux-solaires-temps-nuageux/"
+  },
+  {
+    "slug": "toiture-adaptee-panneaux-solaires",
+    "title": "Ma toiture est-elle adaptée aux panneaux solaires ? Orientation, inclinaison, ombrage",
+    "focus": "toiture adaptée aux panneaux solaires",
+    "url": "https://www.frexolaire.com/blog/toiture-adaptee-panneaux-solaires/"
+  },
+  {
+    "slug": "panneaux-solaires-seine-et-marne",
+    "title": "Panneaux solaires en Seine-et-Marne : le guide 2026",
+    "focus": "panneaux solaires Seine-et-Marne",
+    "url": "https://www.frexolaire.com/blog/panneaux-solaires-seine-et-marne/"
+  },
+  {
+    "slug": "routeur-solaire-fonctionnement-prix-2026",
+    "title": "Routeur solaire : fonctionnement, prix, rentabilité 2026",
+    "focus": "routeur solaire",
+    "url": "https://www.frexolaire.com/blog/routeur-solaire-fonctionnement-prix-2026/"
+  },
+  {
+    "slug": "etude-ombrage-panneaux-solaires",
+    "title": "Étude d'ombrage avant panneaux solaires : guide 2026",
+    "focus": "panneau solaire à l'ombre",
+    "url": "https://www.frexolaire.com/blog/etude-ombrage-panneaux-solaires/"
+  },
+  {
+    "slug": "location-toiture-photovoltaique",
+    "title": "Location de toiture photovoltaïque : bail, loyer, risques",
+    "focus": "location de toiture photovoltaïque",
+    "url": "https://www.frexolaire.com/blog/location-toiture-photovoltaique/"
   },
   {
     "slug": "panneaux-solaires-hauts-de-seine-92",
-    "title": "Panneaux solaires dans les Hauts-de-Seine (92)",
-    "focus": "panneaux solaires Hauts-de-Seine"
+    "title": "Panneaux solaires dans les Hauts-de-Seine (92) : production réelle, règles d'urbanisme et rentabilité 2026",
+    "focus": "panneaux solaires Hauts-de-Seine",
+    "url": "https://www.frexolaire.com/blog/panneaux-solaires-hauts-de-seine-92/"
   },
   {
     "slug": "panneaux-solaires-essonne-91",
-    "title": "Panneaux solaires en Essonne (91)",
-    "focus": "panneaux solaires Essonne"
+    "title": "Panneaux solaires en Essonne (91) : le département le plus favorable d'Île-de-France pour l'autoconsommation",
+    "focus": "panneaux solaires Essonne",
+    "url": "https://www.frexolaire.com/blog/panneaux-solaires-essonne-91/"
   },
   {
     "slug": "panneaux-solaires-seine-saint-denis-93",
-    "title": "Panneaux solaires en Seine-Saint-Denis (93)",
-    "focus": "panneaux solaires Seine-Saint-Denis"
+    "title": "Panneaux solaires en Seine-Saint-Denis (93) : pavillons, copropriétés et toitures d'entrepôts, ce qui est rentable en 2026",
+    "focus": "panneaux solaires Seine-Saint-Denis",
+    "url": "https://www.frexolaire.com/blog/panneaux-solaires-seine-saint-denis-93/"
   },
   {
     "slug": "panneaux-solaires-val-de-marne-94",
-    "title": "Panneaux solaires dans le Val-de-Marne (94)",
-    "focus": "panneaux solaires Val-de-Marne"
+    "title": "Panneaux solaires dans le Val-de-Marne (94) : production simulée (PVGIS), bords de Marne protégés et rentabilité 2026",
+    "focus": "panneaux solaires Val-de-Marne",
+    "url": "https://www.frexolaire.com/blog/panneaux-solaires-val-de-marne-94/"
   },
   {
     "slug": "panneaux-solaires-val-d-oise-95",
-    "title": "Panneaux solaires dans le Val-d'Oise (95)",
-    "focus": "panneaux solaires Val-d'Oise"
-  },
-  {
-    "slug": "panneaux-solaires-normandie-rouen-caen",
-    "title": "Panneaux solaires en Normandie : Rouen et Caen",
-    "focus": "panneaux solaires Normandie"
-  },
-  {
-    "slug": "panneaux-solaires-centre-val-de-loire-orleans-tours",
-    "title": "Panneaux solaires en Centre-Val de Loire : Orléans, Tours, Blois",
-    "focus": "panneaux solaires Centre-Val de Loire"
-  },
-  {
-    "slug": "panneaux-solaires-nancy-metz-lorraine",
-    "title": "Panneaux solaires à Nancy et Metz",
-    "focus": "panneaux solaires Nancy"
-  },
-  {
-    "slug": "panneaux-solaires-grenoble-isere",
-    "title": "Panneaux solaires à Grenoble et en Isère",
-    "focus": "panneaux solaires Grenoble"
-  },
-  {
-    "slug": "panneaux-solaires-toulon-var",
-    "title": "Panneaux solaires à Toulon et dans le Var",
-    "focus": "panneaux solaires Toulon"
+    "title": "Panneaux solaires dans le Val-d'Oise (95) : Cergy, Argenteuil, Vexin, ce qui change selon la commune",
+    "focus": "panneaux solaires Val-d'Oise",
+    "url": "https://www.frexolaire.com/blog/panneaux-solaires-val-d-oise-95/"
   },
   {
     "slug": "panneaux-solaires-pau-pays-basque",
-    "title": "Panneaux solaires à Pau, Bayonne et au Pays basque",
-    "focus": "panneaux solaires Pau"
+    "title": "Panneaux solaires à Pau, Bayonne et au Pays basque : production simulée (PVGIS), pluie, patrimoine basque et rentabilité 2026",
+    "focus": "panneau solaire au Pays basque",
+    "url": "https://www.frexolaire.com/blog/panneaux-solaires-pau-pays-basque/"
+  },
+  {
+    "slug": "panneaux-solaires-rennes-ille-et-vilaine",
+    "title": "Panneaux solaires à Rennes et en Ille-et-Vilaine : 1 115 kWh/kWc simulés (PVGIS), plus qu'à Paris",
+    "focus": "panneau solaire en Ille-et-Vilaine",
+    "url": "https://www.frexolaire.com/blog/panneaux-solaires-rennes-ille-et-vilaine/"
+  },
+  {
+    "slug": "raccordement-enedis-panneaux-solaires-2026",
+    "title": "Raccordement Enedis : les étapes pour vos panneaux solaires",
+    "focus": "raccordement Enedis panneaux solaires",
+    "url": "https://www.frexolaire.com/blog/raccordement-enedis-panneaux-solaires-2026/"
+  },
+  {
+    "slug": "panneaux-solaires-yvelines-78",
+    "title": "Panneaux solaires Yvelines (78) : production, règles, prix",
+    "focus": "panneaux solaires Yvelines",
+    "url": "https://www.frexolaire.com/blog/panneaux-solaires-yvelines-78/"
+  },
+  {
+    "slug": "panneaux-solaires-taxe-fonciere-2026",
+    "title": "Panneaux solaires et taxe foncière 2026 : exonération",
+    "focus": "taxe foncière panneaux solaires",
+    "url": "https://www.frexolaire.com/blog/panneaux-solaires-taxe-fonciere-2026/"
+  },
+  {
+    "slug": "quand-installer-panneaux-solaires-2026",
+    "title": "Quand installer ses panneaux solaires en 2026 ?",
+    "focus": "quand installer ses panneaux solaires",
+    "url": "https://www.frexolaire.com/blog/quand-installer-panneaux-solaires-2026/"
+  },
+  {
+    "slug": "poids-panneaux-solaires-toiture-charge",
+    "title": "Poids d’un panneau photovoltaïque : 18 à 25 kg, et votre toiture ?",
+    "focus": "Poids panneau",
+    "url": "https://www.frexolaire.com/blog/poids-panneaux-solaires-toiture-charge/"
+  },
+  {
+    "slug": "combien-panneaux-solaires-maison",
+    "title": "Combien de panneaux solaires pour une maison ? Le calcul simple (2026)",
+    "focus": "combien de panneaux solaires pour une maison",
+    "url": "https://www.frexolaire.com/blog/combien-panneaux-solaires-maison/"
+  },
+  {
+    "slug": "prix-carburant-voiture-electrique-recharge-solaire-2026",
+    "title": "Prix carburant voiture électrique : le calcul fin 2026",
+    "focus": "prix carburant voiture électrique",
+    "url": "https://www.frexolaire.com/blog/prix-carburant-voiture-electrique-recharge-solaire-2026/"
+  },
+  {
+    "slug": "chauffage-solaire-thermique-ou-photovoltaique",
+    "title": "Chauffage solaire : thermique ou photovoltaïque en 2026 ?",
+    "focus": "chauffage solaire",
+    "url": "https://www.frexolaire.com/blog/chauffage-solaire-thermique-ou-photovoltaique/"
+  },
+  {
+    "slug": "dpe-panneaux-solaires-impact-2026",
+    "title": "DPE et panneaux solaires : quel impact en 2026 ?",
+    "focus": "DPE panneaux solaires",
+    "url": "https://www.frexolaire.com/blog/dpe-panneaux-solaires-impact-2026/"
+  },
+  {
+    "slug": "panneaux-solaires-rueil-malmaison",
+    "title": "Panneaux solaires à Rueil-Malmaison : guide 2026",
+    "focus": "panneaux solaires Rueil-Malmaison",
+    "url": "https://www.frexolaire.com/blog/panneaux-solaires-rueil-malmaison/"
+  },
+  {
+    "slug": "pvgis-simulateur-production-solaire",
+    "title": "PVGIS, le simulateur européen : estimer sa production solaire avant de signer",
+    "focus": "PVGIS",
+    "url": "https://www.frexolaire.com/blog/pvgis-simulateur-production-solaire/"
+  },
+  {
+    "slug": "orientation-inclinaison-panneaux-solaires-sud-est-ouest",
+    "title": "Orientation panneaux solaires : sud ou est-ouest ?",
+    "focus": "inclinaison panneau solaire",
+    "url": "https://www.frexolaire.com/blog/orientation-inclinaison-panneaux-solaires-sud-est-ouest/"
+  },
+  {
+    "slug": "linky-panneaux-solaires-fonctionnement-2026",
+    "title": "Compteur Linky et panneaux solaires : comment ça marche",
+    "focus": "Linky : panneaux solaires",
+    "url": "https://www.frexolaire.com/blog/linky-panneaux-solaires-fonctionnement-2026/"
+  },
+  {
+    "slug": "fiscalite-revente-surplus-solaire-impots-2026",
+    "title": "Revente du surplus solaire : imposable ou exonéré en 2026 ?",
+    "focus": "revente surplus solaire",
+    "url": "https://www.frexolaire.com/blog/fiscalite-revente-surplus-solaire-impots-2026/"
+  },
+  {
+    "slug": "suivi-de-production-photovoltaique",
+    "title": "Suivi de production photovoltaïque : guide 2026",
+    "focus": "suivi de production photovoltaïque",
+    "url": "https://www.frexolaire.com/blog/suivi-de-production-photovoltaique/"
+  },
+  {
+    "slug": "hausse-tarif-reglemente-electricite-2026-solaire",
+    "title": "Tarif réglementé électricité 2026 : le solaire rentable ?",
+    "focus": "tarif réglementé de l'électricité",
+    "url": "https://www.frexolaire.com/blog/hausse-tarif-reglemente-electricite-2026-solaire/"
+  },
+  {
+    "slug": "rge-qualipv-verifier-installateur-solaire-2026",
+    "title": "RGE QualiPV 2026 : vérifier son installateur solaire",
+    "focus": "RGE QualiPV",
+    "url": "https://www.frexolaire.com/blog/rge-qualipv-verifier-installateur-solaire-2026/"
+  },
+  {
+    "slug": "panneau-solaire-thermique-photovoltaique-difference",
+    "title": "Panneau solaire thermique ou photovoltaïque : différence",
+    "focus": "solaire thermique ou photovoltaïque",
+    "url": "https://www.frexolaire.com/blog/panneau-solaire-thermique-photovoltaique-difference/"
+  },
+  {
+    "slug": "quel-kit-solaire-choisir",
+    "title": "Quel kit solaire choisir : 3, 6, 9 ou 12 kWc ?",
+    "focus": "quel kit solaire choisir",
+    "url": "https://www.frexolaire.com/blog/quel-kit-solaire-choisir/"
+  },
+  {
+    "slug": "kit-solaire-growatt-ou-huawei-aurore-zenith",
+    "title": "Aurore ou Zénith : comparatif de nos deux gammes de kits solaires",
+    "focus": "kit solaire Growatt ou Huawei",
+    "url": "https://www.frexolaire.com/blog/kit-solaire-growatt-ou-huawei-aurore-zenith/"
+  },
+  {
+    "slug": "kit-solaire-avec-ou-sans-batterie",
+    "title": "Kit solaire avec ou sans batterie : que choisir en 2026 ?",
+    "focus": "kit solaire avec ou sans batterie",
+    "url": "https://www.frexolaire.com/blog/kit-solaire-avec-ou-sans-batterie/"
+  },
+  {
+    "slug": "installer-un-kit-solaire",
+    "title": "Installer un kit solaire : soi-même ou par un installateur (TVA, démarches, Consuel)",
+    "focus": "installer un kit solaire",
+    "url": "https://www.frexolaire.com/blog/installer-un-kit-solaire/"
+  },
+  {
+    "slug": "fixation-panneau-solaire-systemes",
+    "title": "Fixation des panneaux solaires : quel système pour tuiles, ardoise, bac acier ou toit plat ?",
+    "focus": "fixation panneau solaire",
+    "url": "https://www.frexolaire.com/blog/fixation-panneau-solaire-systemes/"
+  },
+  {
+    "slug": "etn-photovoltaique-enquete-technique-nouvelle",
+    "title": "ETN photovoltaïque : l'Enquête de Technique Nouvelle expliquée",
+    "focus": "ETN photovoltaïque",
+    "url": "https://www.frexolaire.com/blog/etn-photovoltaique-enquete-technique-nouvelle/"
+  },
+  {
+    "slug": "avis-technique-photovoltaique-cstb",
+    "title": "Avis Technique photovoltaïque (ATec, DTA) : ce qu'il garantit et comment le vérifier",
+    "focus": "avis technique photovoltaïque",
+    "url": "https://www.frexolaire.com/blog/avis-technique-photovoltaique-cstb/"
+  },
+  {
+    "slug": "broof-t3-photovoltaique",
+    "title": "BROOF(t3) : le classement au feu des toitures et ce qu'il change pour le photovoltaïque",
+    "focus": "broof(t3)",
+    "url": "https://www.frexolaire.com/blog/broof-t3-photovoltaique/"
+  },
+  {
+    "slug": "isolant-classe-c-photovoltaique-toiture-terrasse",
+    "title": "Isolant de classe C et photovoltaïque en toiture terrasse : compressibilité, charges, étanchéité",
+    "focus": "isolant classe c",
+    "url": "https://www.frexolaire.com/blog/isolant-classe-c-photovoltaique-toiture-terrasse/"
+  },
+  {
+    "slug": "declaration-prealable-panneaux-solaires-2026",
+    "title": "Déclaration préalable panneaux solaires : démarches 2026",
+    "focus": "déclaration préalable panneaux solaires",
+    "url": "https://www.frexolaire.com/blog/declaration-prealable-panneaux-solaires-2026/"
+  },
+  {
+    "slug": "vente-totale-panneaux-solaires-2026",
+    "title": "Vente totale panneaux solaires : encore possible en 2026 ?",
+    "focus": "vente totale des panneaux solaires",
+    "url": "https://www.frexolaire.com/blog/vente-totale-panneaux-solaires-2026/"
+  },
+  {
+    "slug": "coupure-courant-panneaux-solaires-onduleur-hybride",
+    "title": "Coupure de courant et panneaux solaires : quel système pour garder l’électricité ?",
+    "focus": "coupure de courant panneaux solaires",
+    "url": "https://www.frexolaire.com/blog/coupure-courant-panneaux-solaires-onduleur-hybride/"
+  },
+  {
+    "slug": "panneaux-solaires-aiko-neostar-guide",
+    "title": "Panneaux Aiko Neostar : quel modèle choisir en 2026 ?",
+    "focus": "Aiko Neostar",
+    "url": "https://www.frexolaire.com/blog/panneaux-solaires-aiko-neostar-guide/"
+  },
+  {
+    "slug": "ajouter-batterie-installation-solaire-existante",
+    "title": "Ajouter une batterie à une installation solaire existante : toutes les solutions en 2026",
+    "focus": "ajouter une batterie",
+    "url": "https://www.frexolaire.com/blog/ajouter-batterie-installation-solaire-existante/"
+  },
+  {
+    "slug": "stockage-batterie-entreprise-armoire-prix",
+    "title": "Stockage par batterie pour entreprise : armoires de 60 à 260 kWh et prix 2026",
+    "focus": "stockage batterie en entreprise",
+    "url": "https://www.frexolaire.com/blog/stockage-batterie-entreprise-armoire-prix/"
+  },
+  {
+    "slug": "fourniture-projet-photovoltaique-professionnel",
+    "title": "Fournir un projet photovoltaïque professionnel : du devis à la livraison sur chantier",
+    "focus": "fourniture de matériel photovoltaïque",
+    "url": "https://www.frexolaire.com/blog/fourniture-projet-photovoltaique-professionnel/"
+  },
+  {
+    "slug": "garantie-fabricant-panneaux-solaires-onduleurs-2026",
+    "title": "Garantie panneaux solaires et onduleurs : le guide 2026",
+    "focus": "garantie panneau solaire",
+    "url": "https://www.frexolaire.com/blog/garantie-fabricant-panneaux-solaires-onduleurs-2026/"
+  },
+  {
+    "slug": "photovoltaique-erp-classement-batiment",
+    "title": "Photovoltaïque en ERP : classement des bâtiments et règles de sécurité",
+    "focus": "panneaux solaires ERP réglementation",
+    "url": "https://www.frexolaire.com/blog/photovoltaique-erp-classement-batiment/"
+  },
+  {
+    "slug": "photovoltaique-icpe-entrepot",
+    "title": "ICPE photovoltaïque : régimes, rubrique 1510, démarches",
+    "focus": "ICPE photovoltaïque",
+    "url": "https://www.frexolaire.com/blog/photovoltaique-icpe-entrepot/"
+  },
+  {
+    "slug": "assurance-photovoltaique-apsad-d20",
+    "title": "APSAD D20 : référentiel incendie du photovoltaïque pro",
+    "focus": "APSAD D20",
+    "url": "https://www.frexolaire.com/blog/assurance-photovoltaique-apsad-d20/"
+  },
+  {
+    "slug": "obligation-solarisation-toitures-batiments",
+    "title": "Obligation de solarisation des toitures : L171-4 et 2028",
+    "focus": "obligation de solarisation",
+    "url": "https://www.frexolaire.com/blog/obligation-solarisation-toitures-batiments/"
+  },
+  {
+    "slug": "fiscalite-photovoltaique-professionnel",
+    "title": "Fiscalité photovoltaïque pro : IFER, CFE, TVA, amortissement",
+    "focus": "fiscalité photovoltaïque professionnel",
+    "url": "https://www.frexolaire.com/blog/fiscalite-photovoltaique-professionnel/"
+  },
+  {
+    "slug": "garanties-origine-electricite-solaire",
+    "title": "Garantie d'origine : l'électricité solaire et ses règles",
+    "focus": "Garantie d'origine",
+    "url": "https://www.frexolaire.com/blog/garanties-origine-electricite-solaire/"
+  },
+  {
+    "slug": "desamiantage-fibrociment-bac-acier-photovoltaique",
+    "title": "Désamiantage toiture fibrociment avant photovoltaïque",
+    "focus": "désamiantage toiture fibrociment",
+    "url": "https://www.frexolaire.com/blog/desamiantage-fibrociment-bac-acier-photovoltaique/"
+  },
+  {
+    "slug": "hangar-photovoltaique-agricole",
+    "title": "Hangar photovoltaïque agricole : gratuit, autofinancé, loué",
+    "focus": "hangar photovoltaïque agricole",
+    "url": "https://www.frexolaire.com/blog/hangar-photovoltaique-agricole/"
+  },
+  {
+    "slug": "tarif-s21-appel-offres-cre-photovoltaique",
+    "title": "Tarif S21 et appels d'offres CRE photovoltaïque en 2026",
+    "focus": "tarif S21",
+    "url": "https://www.frexolaire.com/blog/tarif-s21-appel-offres-cre-photovoltaique/"
+  },
+  {
+    "slug": "etude-faisabilite-photovoltaique",
+    "title": "Étude de faisabilité photovoltaïque : contenu et livrables",
+    "focus": "étude de faisabilité photovoltaïque",
+    "url": "https://www.frexolaire.com/blog/etude-faisabilite-photovoltaique/"
+  },
+  {
+    "slug": "tri-van-rentabilite-photovoltaique",
+    "title": "TRI photovoltaïque et VAN : méthode et exemple chiffré",
+    "focus": "TRI photovoltaïque",
+    "url": "https://www.frexolaire.com/blog/tri-van-rentabilite-photovoltaique/"
+  },
+  {
+    "slug": "combien-rapporte-500-1000-m2-panneaux-solaires",
+    "title": "Combien rapporte 500 m² de panneaux solaires (et 1 000 m²)",
+    "focus": "combien rapporte 500 m² de panneaux solaires",
+    "url": "https://www.frexolaire.com/blog/combien-rapporte-500-1000-m2-panneaux-solaires/"
+  },
+  {
+    "slug": "tuiles-solaires-photovoltaiques",
+    "title": "Tuiles solaires photovoltaïques : avantages, limites, prix",
+    "focus": "tuiles solaires",
+    "url": "https://www.frexolaire.com/blog/tuiles-solaires-photovoltaiques/"
+  },
+  {
+    "slug": "prix-materiel-solaire",
+    "title": "Prix du matériel solaire en France : relevé du 30 novembre 2026",
+    "focus": "Prix du matériel solaire",
+    "url": "https://www.frexolaire.com/blog/prix-materiel-solaire/"
+  },
+  {
+    "slug": "onduleur-et-batterie-separes-ou-tout-en-un",
+    "title": "Onduleur et batterie séparés ou tout-en-un : que choisir en 2026 ?",
+    "focus": "onduleur et batterie séparés",
+    "url": "https://www.frexolaire.com/blog/onduleur-et-batterie-separes-ou-tout-en-un/"
+  },
+  {
+    "slug": "dimension-panneau-solaire",
+    "title": "Dimension d’un panneau solaire : taille, surface et poids par puissance",
+    "focus": "dimension panneau solaire",
+    "url": "https://www.frexolaire.com/blog/dimension-panneau-solaire/"
+  },
+  {
+    "slug": "cacsi-enedis",
+    "title": "CACSI Enedis : la convention d’autoconsommation sans injection, étape par étape",
+    "focus": "cacsi enedis",
+    "url": "https://www.frexolaire.com/blog/cacsi-enedis/"
+  },
+  {
+    "slug": "quelle-batterie-panneau-solaire-3000w-6000w",
+    "title": "Quelle batterie pour des panneaux solaires de 3000 W, 6000 W ou 9000 W ?",
+    "focus": "quelle batterie pour panneau solaire 3000w",
+    "url": "https://www.frexolaire.com/blog/quelle-batterie-panneau-solaire-3000w-6000w/"
+  },
+  {
+    "slug": "batterie-plug-and-play-comparatif",
+    "title": "Batterie plug and play : comparatif, prix au kWh et règles en 2026",
+    "focus": "batterie plug and play",
+    "url": "https://www.frexolaire.com/blog/batterie-plug-and-play-comparatif/"
+  },
+  {
+    "slug": "batterie-enphase-guide",
+    "title": "Batterie Enphase : quel modèle choisir, prix et secours en 2026",
+    "focus": "batterie enphase",
+    "url": "https://www.frexolaire.com/blog/batterie-enphase-guide/"
+  },
+  {
+    "slug": "batterie-huawei-luna2000-avis",
+    "title": "Batterie Huawei LUNA2000 : avis, S0 ou S1, compatibilité et capacités",
+    "focus": "batterie huawei",
+    "url": "https://www.frexolaire.com/blog/batterie-huawei-luna2000-avis/"
+  },
+  {
+    "slug": "panneaux-solaires-toiture-amiante-fibrociment",
+    "title": "Panneaux solaires sur toiture amiante : le guide 2026",
+    "focus": "panneaux solaires toiture amiante",
+    "url": "https://www.frexolaire.com/blog/panneaux-solaires-toiture-amiante-fibrociment/"
+  },
+  {
+    "slug": "aides-borne-recharge-2026",
+    "title": "Aides borne de recharge 2026 : ce qui reste vraiment",
+    "focus": "aides borne de recharge",
+    "url": "https://www.frexolaire.com/blog/aides-borne-recharge-2026/"
+  },
+  {
+    "slug": "temps-recharge-voiture-electrique",
+    "title": "Temps de recharge voiture électrique : calcul et exemples",
+    "focus": "temps de recharge voiture électrique",
+    "url": "https://www.frexolaire.com/blog/temps-recharge-voiture-electrique/"
+  },
+  {
+    "slug": "borne-monophasee-ou-triphasee",
+    "title": "Borne monophasée ou triphasée : laquelle choisir ?",
+    "focus": "borne monophasée ou triphasée",
+    "url": "https://www.frexolaire.com/blog/borne-monophasee-ou-triphasee/"
+  },
+  {
+    "slug": "prise-renforcee-ou-borne-recharge",
+    "title": "Prise renforcée ou borne de recharge : que choisir ?",
+    "focus": "prise renforcée ou borne de recharge",
+    "url": "https://www.frexolaire.com/blog/prise-renforcee-ou-borne-recharge/"
+  },
+  {
+    "slug": "delestage-borne-recharge",
+    "title": "Délestage borne de recharge : comment ça marche ?",
+    "focus": "délestage dynamique",
+    "url": "https://www.frexolaire.com/blog/delestage-borne-recharge/"
+  },
+  {
+    "slug": "differentiel-borne-recharge-type-a-type-b",
+    "title": "Différentiel borne de recharge : type A, F ou B ?",
+    "focus": "différentiel borne de recharge",
+    "url": "https://www.frexolaire.com/blog/differentiel-borne-recharge-type-a-type-b/"
+  },
+  {
+    "slug": "cable-recharge-type-2-choisir",
+    "title": "Câble de recharge type 2 : bien le choisir en 2026",
+    "focus": "câble de recharge type 2",
+    "url": "https://www.frexolaire.com/blog/cable-recharge-type-2-choisir/"
+  },
+  {
+    "slug": "borne-recharge-entreprise-parking",
+    "title": "Borne de recharge entreprise : obligations et parking",
+    "focus": "borne de recharge entreprise",
+    "url": "https://www.frexolaire.com/blog/borne-recharge-entreprise-parking/"
+  },
+  {
+    "slug": "borne-recharge-connectee-ocpp-rfid-mid",
+    "title": "Borne de recharge OCPP, RFID et MID : qui en a besoin",
+    "focus": "borne de recharge OCPP",
+    "url": "https://www.frexolaire.com/blog/borne-recharge-connectee-ocpp-rfid-mid/"
+  },
+  {
+    "slug": "comparatif-bornes-recharge-2026",
+    "title": "Comparatif bornes de recharge 2026 : 13 marques",
+    "focus": "comparatif bornes de recharge",
+    "url": "https://www.frexolaire.com/blog/comparatif-bornes-recharge-2026/"
+  },
+  {
+    "slug": "borne-recharge-mode-solaire",
+    "title": "Borne de recharge solaire : laquelle choisir en 2026 ?",
+    "focus": "borne de recharge solaire",
+    "url": "https://www.frexolaire.com/blog/borne-recharge-mode-solaire/"
+  },
+  {
+    "slug": "recharge-bidirectionnelle-v2g-v2h",
+    "title": "Recharge bidirectionnelle V2G, V2H, V2L en France en 2026",
+    "focus": "recharge bidirectionnelle",
+    "url": "https://www.frexolaire.com/blog/recharge-bidirectionnelle-v2g-v2h/"
+  },
+  {
+    "slug": "economiser-facture-electricite-panneaux-solaires",
+    "title": "Combien économiser sur sa facture d'électricité avec des panneaux solaires ?",
+    "focus": "économiser facture électricité panneaux solaires",
+    "url": "https://www.frexolaire.com/blog/economiser-facture-electricite-panneaux-solaires/"
+  },
+  {
+    "slug": "panneau-solaire-full-black",
+    "title": "Panneau solaire full black : rendement, chaleur, ABF",
+    "focus": "panneau solaire full black",
+    "url": "https://www.frexolaire.com/blog/panneau-solaire-full-black/"
+  },
+  {
+    "slug": "onduleur-triphase",
+    "title": "Onduleur triphasé : quand le choisir et lequel prendre",
+    "focus": "onduleur triphasé",
+    "url": "https://www.frexolaire.com/blog/onduleur-triphase/"
+  },
+  {
+    "slug": "micro-onduleur-enphase",
+    "title": "Micro-onduleur Enphase IQ8 : quel modèle choisir",
+    "focus": "micro-onduleur Enphase",
+    "url": "https://www.frexolaire.com/blog/micro-onduleur-enphase/"
+  },
+  {
+    "slug": "onduleur-hybride-ou-micro-onduleur",
+    "title": "Onduleur hybride ou micro-onduleur : que choisir ?",
+    "focus": "onduleur hybride ou micro-onduleur",
+    "url": "https://www.frexolaire.com/blog/onduleur-hybride-ou-micro-onduleur/"
+  },
+  {
+    "slug": "choisir-batterie-solaire",
+    "title": "Quelle batterie solaire choisir ? 11 critères et checklist",
+    "focus": "quelle batterie solaire choisir",
+    "url": "https://www.frexolaire.com/blog/choisir-batterie-solaire/"
+  },
+  {
+    "slug": "pronovo-retribution-unique-suisse",
+    "title": "Pronovo : montant de la rétribution unique en Suisse (2026-2027)",
+    "focus": "pronovo",
+    "url": "https://www.frexolaire.com/blog/pronovo-retribution-unique-suisse/"
+  },
+  {
+    "slug": "norme-nf-en-50549-10-onduleur-2027",
+    "title": "Norme NF EN 50549-10 : l'onduleur certifié obligatoire au 1er janvier 2027",
+    "focus": "NF EN 50549-10",
+    "url": "https://www.frexolaire.com/blog/norme-nf-en-50549-10-onduleur-2027/"
+  },
+  {
+    "slug": "zendure-smart-meter-1ct-s-3ct-s-installation",
+    "title": "Zendure Smart Meter 1CT-S et 3CT-S : installation, branchement et application (notice en français)",
+    "focus": "smart meter 1ct-s installation",
+    "url": "https://www.frexolaire.com/blog/zendure-smart-meter-1ct-s-3ct-s-installation/"
+  },
+  {
+    "slug": "heures-creuses-panneaux-solaires-option-tarifaire-2026",
+    "title": "Heures creuses ou Base avec des panneaux solaires 2026",
+    "focus": "heures creuses panneaux solaires",
+    "url": "https://www.frexolaire.com/blog/heures-creuses-panneaux-solaires-option-tarifaire-2026/"
+  },
+  {
+    "slug": "acheter-panneaux-solaires-palette",
+    "title": "Panneau solaire à la palette ou à l'unité (LONGi, Jinko, JA Solar) : ce qu'il faut savoir",
+    "focus": "panneau solaire palette",
+    "url": "https://www.frexolaire.com/blog/acheter-panneaux-solaires-palette/"
+  },
+  {
+    "slug": "meilleur-micro-onduleur-comparatif-2026",
+    "title": "Meilleur micro-onduleur 2026 : comparatif et guide de choix",
+    "focus": "meilleur micro onduleur",
+    "url": "https://www.frexolaire.com/blog/meilleur-micro-onduleur-comparatif-2026/"
+  },
+  {
+    "slug": "meilleures-marques-panneaux-solaires-2026",
+    "title": "Meilleures marques de panneaux solaires en 2026 : classement par critère",
+    "focus": "meilleure marque panneau solaire",
+    "url": "https://www.frexolaire.com/blog/meilleures-marques-panneaux-solaires-2026/"
+  },
+  {
+    "slug": "taux-autoconsommation-solaire",
+    "title": "Taux d'autoconsommation solaire : définition, calcul et taux atteignable (avec ou sans batterie)",
+    "focus": "taux d'autoconsommation",
+    "url": "https://www.frexolaire.com/blog/taux-autoconsommation-solaire/"
+  },
+  {
+    "slug": "entretien-depannage-panneaux-solaires",
+    "title": "Entretien et dépannage de panneaux solaires partout en France",
+    "focus": "entretien panneaux solaires",
+    "url": "https://www.frexolaire.com/entretien-depannage-panneaux-solaires/"
+  },
+  {
+    "slug": "photovoltaique-batiment-agricole",
+    "title": "Photovoltaïque pour bâtiment agricole : matériel, pose ou accompagnement",
+    "focus": "photovoltaique batiment agricole",
+    "url": "https://www.frexolaire.com/installation-panneaux-solaires/photovoltaique-batiment-agricole/"
+  },
+  {
+    "slug": "panneaux-solaires-livraison-suisse",
+    "title": "Panneau solaire en Suisse : prix HT, TVA 8,1 %, Pronovo et douane",
+    "focus": "panneau solaire suisse",
+    "url": "https://www.frexolaire.com/panneaux-solaires-livraison-suisse/"
+  },
+  {
+    "slug": "installateur-photovoltaique-corse",
+    "title": "Installateur photovoltaïque en Corse certifié RGE QualiPV",
+    "focus": "panneaux solaires corse",
+    "url": "https://www.frexolaire.com/installateur-photovoltaique-corse/"
+  },
+  {
+    "slug": "landes-40",
+    "title": "Installateur photovoltaïque dans les Landes (40), certifié RGE QualiPV",
+    "focus": "installateur photovoltaïque Landes",
+    "url": "https://www.frexolaire.com/installateur-photovoltaique-nouvelle-aquitaine/landes-40/"
+  },
+  {
+    "slug": "la-rochelle-17",
+    "title": "Installation de panneaux solaires à La Rochelle (17), certifié RGE QualiPV",
+    "focus": "panneaux solaires la rochelle",
+    "url": "https://www.frexolaire.com/installateur-photovoltaique-nouvelle-aquitaine/la-rochelle-17/"
+  },
+  {
+    "slug": "systeme-solaire-tout-en-un",
+    "title": "Système solaire tout-en-un : le guide pour bien choisir",
+    "focus": "système solaire tout-en-un",
+    "url": "https://www.frexolaire.com/systeme-solaire-tout-en-un/"
+  },
+  {
+    "slug": "nord-59",
+    "title": "Installateur photovoltaïque dans le Nord (59), certifié RGE QualiPV",
+    "focus": "installateur photovoltaïque Nord",
+    "url": "https://www.frexolaire.com/installateur-photovoltaique-hauts-de-france/nord-59/"
+  },
+  {
+    "slug": "calvados-14",
+    "title": "Installateur photovoltaïque dans le Calvados (14), certifié RGE QualiPV",
+    "focus": "installateur photovoltaïque Calvados",
+    "url": "https://www.frexolaire.com/installateur-photovoltaique-normandie/calvados-14/"
+  },
+  {
+    "slug": "isere-38",
+    "title": "Installateur photovoltaïque dans l’Isère (38), certifié RGE QualiPV",
+    "focus": "installateur photovoltaïque Isère",
+    "url": "https://www.frexolaire.com/installateur-photovoltaique-auvergne-rhone-alpes/isere-38/"
+  },
+  {
+    "slug": "gard-30",
+    "title": "Installateur photovoltaïque dans le Gard (30), certifié RGE QualiPV",
+    "focus": "installateur photovoltaïque Gard",
+    "url": "https://www.frexolaire.com/installateur-photovoltaique-occitanie/gard-30/"
+  },
+  {
+    "slug": "finistere-29",
+    "title": "Installateur photovoltaïque dans le Finistère (29), certifié RGE QualiPV",
+    "focus": "installateur photovoltaïque Finistère",
+    "url": "https://www.frexolaire.com/installateur-photovoltaique-bretagne/finistere-29/"
+  },
+  {
+    "slug": "certifications-onduleurs",
+    "title": "Certifications des onduleurs",
+    "focus": "Certificats onduleurs",
+    "url": "https://www.frexolaire.com/certifications-onduleurs/"
+  },
+  {
+    "slug": "fiches-techniques",
+    "title": "Fiches techniques",
+    "focus": "Fiches techniques photovoltaïques en PDF",
+    "url": "https://www.frexolaire.com/fiches-techniques/"
+  },
+  {
+    "slug": "schemas-installation-photovoltaique",
+    "title": "Schémas d'installation photovoltaïque",
+    "focus": "Schémas d'installation photovoltaïque",
+    "url": "https://www.frexolaire.com/schemas-installation-photovoltaique/"
+  },
+  {
+    "slug": "marques",
+    "title": "Nos marques de matériel photovoltaïque",
+    "focus": "Marques",
+    "url": "https://www.frexolaire.com/marques/"
+  },
+  {
+    "slug": "nice-06",
+    "title": "Installation de panneaux solaires à Nice (06)",
+    "focus": "panneaux solaires à Nice",
+    "url": "https://www.frexolaire.com/installateur-photovoltaique-paca/nice-06/"
+  },
+  {
+    "slug": "lyon-69",
+    "title": "Installation de panneaux solaires à Lyon (69)",
+    "focus": "panneaux solaires à Lyon",
+    "url": "https://www.frexolaire.com/installateur-photovoltaique-auvergne-rhone-alpes/lyon-69/"
+  },
+  {
+    "slug": "montpellier-34",
+    "title": "Installation de panneaux solaires à Montpellier (34)",
+    "focus": "panneaux solaires à Montpellier",
+    "url": "https://www.frexolaire.com/installateur-photovoltaique-occitanie/montpellier-34/"
+  },
+  {
+    "slug": "dijon-21",
+    "title": "Installation de panneaux solaires à Dijon (21)",
+    "focus": "panneaux solaires à Dijon",
+    "url": "https://www.frexolaire.com/installateur-photovoltaique-bourgogne-franche-comte/dijon-21/"
+  },
+  {
+    "slug": "strasbourg-67",
+    "title": "Installation de panneaux solaires à Strasbourg (67)",
+    "focus": "panneaux solaires à Strasbourg",
+    "url": "https://www.frexolaire.com/installateur-photovoltaique-grand-est/strasbourg-67/"
+  },
+  {
+    "slug": "nantes-44",
+    "title": "Installation de panneaux solaires à Nantes (44)",
+    "focus": "panneaux solaires à Nantes",
+    "url": "https://www.frexolaire.com/installateur-photovoltaique-pays-de-la-loire/nantes-44/"
+  },
+  {
+    "slug": "installateur-photovoltaique-bourgogne-franche-comte",
+    "title": "Installateur photovoltaïque en Bourgogne-Franche-Comté certifié RGE QualiPV",
+    "focus": "installateur photovoltaïque Bourgogne-Franche-Comté",
+    "url": "https://www.frexolaire.com/installateur-photovoltaique-bourgogne-franche-comte/"
+  },
+  {
+    "slug": "installateur-photovoltaique-centre-val-de-loire",
+    "title": "Installateur photovoltaïque en Centre-Val de Loire certifié RGE QualiPV",
+    "focus": "installateur photovoltaïque Centre-Val de Loire",
+    "url": "https://www.frexolaire.com/installateur-photovoltaique-centre-val-de-loire/"
+  },
+  {
+    "slug": "installateur-photovoltaique-pays-de-la-loire",
+    "title": "Installateur photovoltaïque en Pays de la Loire certifié RGE QualiPV",
+    "focus": "installateur photovoltaïque Pays de la Loire",
+    "url": "https://www.frexolaire.com/installateur-photovoltaique-pays-de-la-loire/"
+  },
+  {
+    "slug": "installateur-photovoltaique-grand-est",
+    "title": "Installateur photovoltaïque en Grand Est certifié RGE QualiPV",
+    "focus": "installateur photovoltaïque Grand Est",
+    "url": "https://www.frexolaire.com/installateur-photovoltaique-grand-est/"
+  },
+  {
+    "slug": "installateur-photovoltaique-hauts-de-france",
+    "title": "Installateur photovoltaïque en Hauts-de-France certifié RGE QualiPV",
+    "focus": "installateur photovoltaïque Hauts-de-France",
+    "url": "https://www.frexolaire.com/installateur-photovoltaique-hauts-de-france/"
+  },
+  {
+    "slug": "installateur-photovoltaique-normandie",
+    "title": "Installateur photovoltaïque en Normandie certifié RGE QualiPV",
+    "focus": "installateur photovoltaïque Normandie",
+    "url": "https://www.frexolaire.com/installateur-photovoltaique-normandie/"
+  },
+  {
+    "slug": "installateur-photovoltaique-bretagne",
+    "title": "Installateur photovoltaïque en Bretagne certifié RGE QualiPV",
+    "focus": "installateur photovoltaïque Bretagne",
+    "url": "https://www.frexolaire.com/installateur-photovoltaique-bretagne/"
+  },
+  {
+    "slug": "perpignan-66",
+    "title": "Installation de panneaux solaires à Perpignan (66)",
+    "focus": "panneaux solaires à Perpignan",
+    "url": "https://www.frexolaire.com/installateur-photovoltaique-occitanie/perpignan-66/"
+  },
+  {
+    "slug": "marseille-13",
+    "title": "Installation de panneaux solaires à Marseille (13)",
+    "focus": "panneaux solaires à Marseille",
+    "url": "https://www.frexolaire.com/installateur-photovoltaique-paca/marseille-13/"
+  },
+  {
+    "slug": "bordeaux-33",
+    "title": "Installation de panneaux solaires à Bordeaux (33)",
+    "focus": "panneaux solaires à Bordeaux",
+    "url": "https://www.frexolaire.com/installateur-photovoltaique-nouvelle-aquitaine/bordeaux-33/"
+  },
+  {
+    "slug": "toulouse-31",
+    "title": "Installation de panneaux solaires à Toulouse (31)",
+    "focus": "panneaux solaires à Toulouse",
+    "url": "https://www.frexolaire.com/installateur-photovoltaique-occitanie/toulouse-31/"
+  },
+  {
+    "slug": "installateur-photovoltaique-auvergne-rhone-alpes",
+    "title": "Installateur photovoltaïque en Auvergne-Rhône-Alpes certifié RGE QualiPV",
+    "focus": "installateur photovoltaïque Auvergne-Rhône-Alpes",
+    "url": "https://www.frexolaire.com/installateur-photovoltaique-auvergne-rhone-alpes/"
+  },
+  {
+    "slug": "installateur-photovoltaique-paca",
+    "title": "Installateur photovoltaïque en Provence-Alpes-Côte d'Azur certifié RGE QualiPV",
+    "focus": "Installateur photovoltaïque PACA",
+    "url": "https://www.frexolaire.com/installateur-photovoltaique-paca/"
+  },
+  {
+    "slug": "installateur-photovoltaique-nouvelle-aquitaine",
+    "title": "Installateur photovoltaïque en Nouvelle-Aquitaine certifié RGE QualiPV",
+    "focus": "installateur photovoltaïque Nouvelle-Aquitaine",
+    "url": "https://www.frexolaire.com/installateur-photovoltaique-nouvelle-aquitaine/"
+  },
+  {
+    "slug": "installateur-photovoltaique-occitanie",
+    "title": "Installateur photovoltaïque en Occitanie certifié RGE QualiPV",
+    "focus": "installateur photovoltaïque Occitanie",
+    "url": "https://www.frexolaire.com/installateur-photovoltaique-occitanie/"
+  },
+  {
+    "slug": "panele-fotowoltaiczne-falowniki-sklep",
+    "title": "Panele fotowoltaiczne i falowniki: sklep internetowy z dostawą do Polski",
+    "focus": "panele fotowoltaiczne",
+    "url": "https://www.frexolaire.com/pl/panele-fotowoltaiczne-falowniki-sklep/"
+  },
+  {
+    "slug": "comprar-paineis-solares-inversores",
+    "title": "Comprar painéis solares e inversores com entrega em Portugal",
+    "focus": "painéis solares",
+    "url": "https://www.frexolaire.com/pt/comprar-paineis-solares-inversores/"
+  },
+  {
+    "slug": "panneaux-solaires-livraison-suede",
+    "title": "Panneaux solaires livrés en Suède : prix et délais",
+    "focus": "Panneaux solaires",
+    "url": "https://www.frexolaire.com/panneaux-solaires-livraison-suede/"
+  },
+  {
+    "slug": "panneaux-solaires-livraison-slovenie",
+    "title": "Panneaux solaires livrés en Slovénie : prix et délais",
+    "focus": "Panneaux solaires",
+    "url": "https://www.frexolaire.com/panneaux-solaires-livraison-slovenie/"
+  },
+  {
+    "slug": "panneaux-solaires-livraison-slovaquie",
+    "title": "Panneaux solaires livrés en Slovaquie : prix et délais",
+    "focus": "Panneaux solaires",
+    "url": "https://www.frexolaire.com/panneaux-solaires-livraison-slovaquie/"
+  },
+  {
+    "slug": "panneaux-solaires-livraison-roumanie",
+    "title": "Panneaux solaires livrés en Roumanie : prix et délais",
+    "focus": "Panneaux solaires",
+    "url": "https://www.frexolaire.com/panneaux-solaires-livraison-roumanie/"
+  },
+  {
+    "slug": "panneaux-solaires-livraison-republique-tcheque",
+    "title": "Panneaux solaires livrés en République tchèque : prix et délais",
+    "focus": "Panneaux solaires",
+    "url": "https://www.frexolaire.com/panneaux-solaires-livraison-republique-tcheque/"
+  },
+  {
+    "slug": "panneaux-solaires-livraison-portugal",
+    "title": "Panneaux solaires livrés au Portugal : transport sur devis",
+    "focus": "Panneaux solaires",
+    "url": "https://www.frexolaire.com/panneaux-solaires-livraison-portugal/"
+  },
+  {
+    "slug": "panneaux-solaires-livraison-pologne",
+    "title": "Panneaux solaires livrés en Pologne : prix et délais",
+    "focus": "Panneaux solaires",
+    "url": "https://www.frexolaire.com/panneaux-solaires-livraison-pologne/"
+  },
+  {
+    "slug": "panneaux-solaires-livraison-pays-bas",
+    "title": "Panneaux solaires livrés aux Pays-Bas : prix et délais",
+    "focus": "Panneaux solaires",
+    "url": "https://www.frexolaire.com/panneaux-solaires-livraison-pays-bas/"
+  },
+  {
+    "slug": "panneaux-solaires-livraison-malte",
+    "title": "Panneaux solaires livrés à Malte : transport sur devis",
+    "focus": "Panneaux solaires",
+    "url": "https://www.frexolaire.com/panneaux-solaires-livraison-malte/"
+  },
+  {
+    "slug": "panneaux-solaires-livraison-luxembourg",
+    "title": "Panneaux solaires livrés au Luxembourg : prix et délais",
+    "focus": "Panneaux solaires",
+    "url": "https://www.frexolaire.com/panneaux-solaires-livraison-luxembourg/"
+  },
+  {
+    "slug": "panneaux-solaires-livraison-lituanie",
+    "title": "Panneaux solaires livrés en Lituanie : prix et délais",
+    "focus": "Panneaux solaires",
+    "url": "https://www.frexolaire.com/panneaux-solaires-livraison-lituanie/"
+  },
+  {
+    "slug": "panneaux-solaires-livraison-lettonie",
+    "title": "Panneaux solaires livrés en Lettonie : prix et délais",
+    "focus": "Panneaux solaires",
+    "url": "https://www.frexolaire.com/panneaux-solaires-livraison-lettonie/"
+  },
+  {
+    "slug": "panneaux-solaires-livraison-italie",
+    "title": "Panneaux solaires livrés en Italie : prix et délais",
+    "focus": "Panneaux solaires",
+    "url": "https://www.frexolaire.com/panneaux-solaires-livraison-italie/"
+  },
+  {
+    "slug": "panneaux-solaires-livraison-irlande",
+    "title": "Panneaux solaires livrés en Irlande : transport sur devis",
+    "focus": "Panneaux solaires",
+    "url": "https://www.frexolaire.com/panneaux-solaires-livraison-irlande/"
+  },
+  {
+    "slug": "panneaux-solaires-livraison-hongrie",
+    "title": "Panneaux solaires livrés en Hongrie : prix et délais",
+    "focus": "Panneaux solaires",
+    "url": "https://www.frexolaire.com/panneaux-solaires-livraison-hongrie/"
+  },
+  {
+    "slug": "panneaux-solaires-livraison-grece",
+    "title": "Panneaux solaires livrés en Grèce : transport sur devis",
+    "focus": "Panneaux solaires",
+    "url": "https://www.frexolaire.com/panneaux-solaires-livraison-grece/"
+  },
+  {
+    "slug": "panneaux-solaires-livraison-finlande",
+    "title": "Panneaux solaires livrés en Finlande : transport sur devis",
+    "focus": "Panneaux solaires",
+    "url": "https://www.frexolaire.com/panneaux-solaires-livraison-finlande/"
+  },
+  {
+    "slug": "panneaux-solaires-livraison-estonie",
+    "title": "Panneaux solaires livrés en Estonie : prix et délais",
+    "focus": "Panneaux solaires",
+    "url": "https://www.frexolaire.com/panneaux-solaires-livraison-estonie/"
+  },
+  {
+    "slug": "panneaux-solaires-livraison-espagne",
+    "title": "Panneaux solaires livrés en Espagne : prix et délais",
+    "focus": "Panneaux solaires",
+    "url": "https://www.frexolaire.com/panneaux-solaires-livraison-espagne/"
+  },
+  {
+    "slug": "panneaux-solaires-livraison-danemark",
+    "title": "Panneaux solaires livrés au Danemark : prix et délais",
+    "focus": "Panneaux solaires",
+    "url": "https://www.frexolaire.com/panneaux-solaires-livraison-danemark/"
+  },
+  {
+    "slug": "panneaux-solaires-livraison-croatie",
+    "title": "Panneaux solaires livrés en Croatie : prix et délais",
+    "focus": "Panneaux solaires",
+    "url": "https://www.frexolaire.com/panneaux-solaires-livraison-croatie/"
+  },
+  {
+    "slug": "panneaux-solaires-livraison-chypre",
+    "title": "Panneaux solaires livrés à Chypre : transport sur devis",
+    "focus": "Panneaux solaires",
+    "url": "https://www.frexolaire.com/panneaux-solaires-livraison-chypre/"
+  },
+  {
+    "slug": "panneaux-solaires-livraison-bulgarie",
+    "title": "Panneaux solaires livrés en Bulgarie : prix et délais",
+    "focus": "Panneaux solaires",
+    "url": "https://www.frexolaire.com/panneaux-solaires-livraison-bulgarie/"
+  },
+  {
+    "slug": "panneaux-solaires-livraison-autriche",
+    "title": "Panneaux solaires livrés en Autriche : prix et délais",
+    "focus": "Panneaux solaires",
+    "url": "https://www.frexolaire.com/panneaux-solaires-livraison-autriche/"
+  },
+  {
+    "slug": "panneaux-solaires-livraison-allemagne",
+    "title": "Panneaux solaires livrés en Allemagne : prix et délais",
+    "focus": "Panneaux solaires",
+    "url": "https://www.frexolaire.com/panneaux-solaires-livraison-allemagne/"
+  },
+  {
+    "slug": "panneaux-solaires-livraison-belgique",
+    "title": "Panneaux solaires livrés en Belgique : prix et délais",
+    "focus": "Panneaux solaires",
+    "url": "https://www.frexolaire.com/panneaux-solaires-livraison-belgique/"
+  },
+  {
+    "slug": "batterie-solaire-15-kwh-prix",
+    "title": "Batterie solaire 15 kWh : prix 2026, en matériel seul et en kit",
+    "focus": "batterie solaire 15 kWh",
+    "url": "https://www.frexolaire.com/batterie-solaire-15-kwh-prix/"
+  },
+  {
+    "slug": "batterie-solaire-5-kwh-prix",
+    "title": "Batterie solaire 5 kWh : prix 2026, en matériel seul et en kit",
+    "focus": "batterie solaire 5 kWh",
+    "url": "https://www.frexolaire.com/batterie-solaire-5-kwh-prix/"
+  },
+  {
+    "slug": "kits-solaires-zenith",
+    "title": "Kits solaires Zénith",
+    "focus": "kit solaire triphasé",
+    "url": "https://www.frexolaire.com/kits-solaires-zenith/"
+  },
+  {
+    "slug": "kits-solaires-aurore",
+    "title": "Kits solaires Aurore",
+    "focus": "kit solaire monophasé",
+    "url": "https://www.frexolaire.com/kits-solaires-aurore/"
+  },
+  {
+    "slug": "fournisseur-photovoltaique-professionnels",
+    "title": "Fournisseur de matériel photovoltaïque pour les professionnels",
+    "focus": "fournisseur de matériel photovoltaïque",
+    "url": "https://www.frexolaire.com/fournisseur-photovoltaique-professionnels/"
+  },
+  {
+    "slug": "pannelli-solari-inverter-vendita-online",
+    "title": "Pannelli solari e inverter: vendita online con consegna in Italia",
+    "focus": "Pannelli solari",
+    "url": "https://www.frexolaire.com/it/pannelli-solari-inverter-vendita-online/"
+  },
+  {
+    "slug": "comprar-placas-solares-inversores",
+    "title": "Comprar placas solares e inversores con envío a España",
+    "focus": "Placas solares",
+    "url": "https://www.frexolaire.com/es/comprar-placas-solares-inversores/"
+  },
+  {
+    "slug": "garanties-assurances-installation-solaire",
+    "title": "Garanties des panneaux solaires et assurances de l'installation",
+    "focus": "garanties installation solaire",
+    "url": "https://www.frexolaire.com/garanties-assurances-installation-solaire/"
+  },
+  {
+    "slug": "onduleur-hors-reseau-off-grid",
+    "title": "Onduleurs hors réseau (off-grid) : choisir et prix",
+    "focus": "onduleur hors réseau",
+    "url": "https://www.frexolaire.com/onduleur-hors-reseau-off-grid/"
+  },
+  {
+    "slug": "solar-installation-cost-france",
+    "title": "Solar installation cost in France (2026)",
+    "focus": "solar panels in France",
+    "url": "https://www.frexolaire.com/en/solar-installation-cost-france/"
+  },
+  {
+    "slug": "solar-ppa-france",
+    "title": "Solar PPA for businesses in France: how it works (2026)",
+    "focus": "solar PPA",
+    "url": "https://www.frexolaire.com/en/solar-ppa-france/"
+  },
+  {
+    "slug": "prix-panneaux-solaires-avec-batterie",
+    "title": "Prix des panneaux solaires avec batterie (2026)",
+    "focus": "panneaux solaires avec batterie",
+    "url": "https://www.frexolaire.com/prix-panneaux-solaires-avec-batterie/"
+  },
+  {
+    "slug": "prix-installation-solaire-var-paca",
+    "title": "Prix d'une installation solaire dans le Var et en PACA (2026)",
+    "focus": "installation panneau solaire Var",
+    "url": "https://www.frexolaire.com/prix-installation-solaire-var-paca/"
+  },
+  {
+    "slug": "tarifs",
+    "title": "Tarifs FreXolaire 2026 : installation solaire, batterie et matériel",
+    "focus": "tarifs frexolaire",
+    "url": "https://www.frexolaire.com/tarifs/"
+  },
+  {
+    "slug": "batterie-solaire-10-kwh-prix",
+    "title": "Batterie solaire 10 kWh : prix 2026, en matériel seul et posée",
+    "focus": "Batterie solaire 10 kWh",
+    "url": "https://www.frexolaire.com/batterie-solaire-10-kwh-prix/"
+  },
+  {
+    "slug": "comparatif-installateurs-photovoltaiques-france",
+    "title": "Installateurs photovoltaïques en France : comment comparer les offres (2026)",
+    "focus": "installateurs photovoltaïques",
+    "url": "https://www.frexolaire.com/comparatif-installateurs-photovoltaiques-france/"
+  },
+  {
+    "slug": "comparatif-vendeurs-materiel-photovoltaique-en-ligne",
+    "title": "Où acheter son matériel photovoltaïque en ligne en France ? Comparatif 2026",
+    "focus": "matériel photovoltaïque en ligne",
+    "url": "https://www.frexolaire.com/comparatif-vendeurs-materiel-photovoltaique-en-ligne/"
+  },
+  {
+    "slug": "solar-equipment-europe",
+    "title": "Solar equipment for Europe: EU-wide delivery",
+    "focus": "solar equipment",
+    "url": "https://www.frexolaire.com/en/solar-equipment-europe/"
+  },
+  {
+    "slug": "statistiques-photovoltaique-france-2026",
+    "title": "Statistiques du photovoltaïque en France 2026",
+    "focus": "statistiques photovoltaïque France",
+    "url": "https://www.frexolaire.com/statistiques-photovoltaique-france-2026/"
+  },
+  {
+    "slug": "materiel-photovoltaique-livraison-france",
+    "title": "Matériel photovoltaïque livré en France et dans l’UE",
+    "focus": "Matériel photovoltaïque",
+    "url": "https://www.frexolaire.com/materiel-photovoltaique-livraison-france/"
+  },
+  {
+    "slug": "batterie-solaire",
+    "title": "Batterie solaire : guide et prix 2026, livraison en France et dans l’UE",
+    "focus": "batterie solaire",
+    "url": "https://www.frexolaire.com/batterie-solaire/"
+  },
+  {
+    "slug": "a-propos",
+    "title": "À propos de FreXolaire",
+    "focus": "FreXolaire",
+    "url": "https://www.frexolaire.com/a-propos/"
+  },
+  {
+    "slug": "val-d-oise-95",
+    "title": "Installateur panneaux solaires dans le Val-d’Oise (95)",
+    "focus": "installateur photovoltaïque",
+    "url": "https://www.frexolaire.com/installateur-photovoltaique-ile-de-france/val-d-oise-95/"
+  },
+  {
+    "slug": "val-de-marne-94",
+    "title": "Installateur panneaux solaires dans le Val-de-Marne (94)",
+    "focus": "Val-de-Marne (94)",
+    "url": "https://www.frexolaire.com/installateur-photovoltaique-ile-de-france/val-de-marne-94/"
+  },
+  {
+    "slug": "seine-saint-denis-93",
+    "title": "Installateur panneaux solaires en Seine-Saint-Denis (93)",
+    "focus": "Seine-Saint-Denis (93)",
+    "url": "https://www.frexolaire.com/installateur-photovoltaique-ile-de-france/seine-saint-denis-93/"
+  },
+  {
+    "slug": "hauts-de-seine-92",
+    "title": "Installateur panneaux solaires dans les Hauts-de-Seine (92)",
+    "focus": "Toiture photovoltaïque dans les Hauts-de-Seine",
+    "url": "https://www.frexolaire.com/installateur-photovoltaique-ile-de-france/hauts-de-seine-92/"
+  },
+  {
+    "slug": "essonne-91",
+    "title": "Installateur panneaux solaires en Essonne (91)",
+    "focus": "Essonne (91)",
+    "url": "https://www.frexolaire.com/installateur-photovoltaique-ile-de-france/essonne-91/"
+  },
+  {
+    "slug": "yvelines-78",
+    "title": "Installateur panneaux solaires dans les Yvelines (78)",
+    "focus": "Installation de panneaux solaires dans les Yvelines",
+    "url": "https://www.frexolaire.com/installateur-photovoltaique-ile-de-france/yvelines-78/"
+  },
+  {
+    "slug": "seine-et-marne-77",
+    "title": "Installateur panneaux solaires en Seine-et-Marne (77)",
+    "focus": "Seine-et-Marne (77)",
+    "url": "https://www.frexolaire.com/installateur-photovoltaique-ile-de-france/seine-et-marne-77/"
+  },
+  {
+    "slug": "paris",
+    "title": "Installateur panneaux solaires à Paris (75)",
+    "focus": "Paris",
+    "url": "https://www.frexolaire.com/installateur-photovoltaique-ile-de-france/paris/"
+  },
+  {
+    "slug": "systemes-professionnels-entreprises",
+    "title": "Installation photovoltaïque en entreprise",
+    "focus": "installation photovoltaïque entreprise",
+    "url": "https://www.frexolaire.com/installation-panneaux-solaires/systemes-professionnels-entreprises/"
+  },
+  {
+    "slug": "faq-panneaux-solaires",
+    "title": "FAQ Panneaux Solaires — Foire aux Questions",
+    "focus": "FAQ panneaux solaires",
+    "url": "https://www.frexolaire.com/faq-panneaux-solaires/"
+  },
+  {
+    "slug": "calcul-de-production-photovoltaique",
+    "title": "Calcul De Production Photovoltaïque",
+    "focus": "Calcul de production photovoltaïque",
+    "url": "https://www.frexolaire.com/installation-panneaux-solaires/calcul-de-production-photovoltaique/"
+  },
+  {
+    "slug": "installation-panneaux-solaires",
+    "title": "Installation de panneaux solaires — Nos services",
+    "focus": "installation de panneaux solaires",
+    "url": "https://www.frexolaire.com/installation-panneaux-solaires/"
+  },
+  {
+    "slug": "solutions-residentielles-particuliers",
+    "title": "Panneaux Solaires pour Particuliers — Solutions Résidentielles",
+    "focus": "panneau solaire maison",
+    "url": "https://www.frexolaire.com/installation-panneaux-solaires/solutions-residentielles-particuliers/"
+  },
+  {
+    "slug": "installations-collectives-coproprietes",
+    "title": "Panneaux Solaires Copropriété — Installations Collectives",
+    "focus": "panneaux solaires copropriété",
+    "url": "https://www.frexolaire.com/installation-panneaux-solaires/installations-collectives-coproprietes/"
+  },
+  {
+    "slug": "installateur-photovoltaique-ile-de-france",
+    "title": "Installateur photovoltaïque en Île-de-France",
+    "focus": "installateur photovoltaïque Île-de-France",
+    "url": "https://www.frexolaire.com/installateur-photovoltaique-ile-de-france/"
   }
 ]

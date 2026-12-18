@@ -1,7 +1,7 @@
 {
   "slug": "exemple-sujet-2026",
   "title": "Titre H1 avec le mot-clé (max 60 caractères)",
-  "status": "publish",
+  "status": "draft",
   "rank_math_title": "Titre SEO ≤ 60 caractères avec mot-clé + année",
   "rank_math_description": "Description 150-158 caractères avec un chiffre et un bénéfice concret pour le lecteur, se terminant proprement.",
   "focus_keyword": "mot-clé principal",
